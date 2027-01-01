@@ -1,8 +1,8 @@
-# Antigravity & AI Agent Setup — 1,002 Skills, 124 Plugins & 45 MCP Servers
+# Antigravity & AI Agent Setup — 1,003 Skills, 124 Plugins & 45 MCP Servers
 
 A complete, sanitized, portable archive and reference catalog of my entire multi-agent ecosystem across **Antigravity**, **Android Studio**, **Cursor**, **OpenInterpreter / Codex**, and **VS Code**:
 
-- **1,002 `SKILL.md` skills** across every tool and plugin suite
+- **1,003 `SKILL.md` skills** across every tool and plugin suite
 - **124 plugins** (34 Antigravity community/custom + 28 Antigravity official/partner Marketplace + 62 OpenInterpreter/Codex plugins)
 - **45 MCP server integrations** (2 global Antigravity MCPs + 11 Antigravity Marketplace plugin MCPs + 31 OpenInterpreter/Codex plugin MCPs + 1 VS Code Agent Host MCP)
 - **2 custom scheduled automations** & **sanitized settings/theme templates**
@@ -18,15 +18,15 @@ A complete, sanitized, portable archive and reference catalog of my entire multi
 | `plugins/` | 34 Antigravity community & custom plugins (motion, 3D, UI, engineering, Obsidian, theme, mascot) | 74 | 2,599 |
 | `marketplace-plugins/` | 28 official & partner Antigravity Marketplace plugins (Workspace, Firebase, Science, Robotics, Design) | 294 | 1,888 |
 | `builtin/` | Antigravity built-in skills & `swarm` plugin | 21 | 56 |
-| `skills/` | Standalone skills (`anatomy`, `find-skills`, 8 Awwwards skills, `motion-authoring`, `recreate`, `vercel-react-best-practices`, `web-design-guidelines`) | 14 | 283 |
+| `skills/` | Standalone skills (`anatomy`, `find-skills`, 8 Awwwards skills, `motion-authoring`, `recreate`, `vercel-react-best-practices`, `web-design-guidelines`, `atom-skin-creator`) | 15 | 287 |
 | `android-studio/skills/` | Android Studio skills (Jetpack Compose, Firebase, ML Kit GenAI, CameraX, Wear OS, Security) | 44 | 493 |
 | `cursor/skills/` | Cursor agent skills (`create-skill`, `create-hook`, `create-rule`, `split-to-prs`, etc.) | 13 | 24 |
 | `openinterpreter/` | 7 Codex/OpenInterpreter system skills + 62 plugins (with 31 `.mcp.json` configs) | 542 | 5,439 |
 | `mcp/` | Sanitized global MCP template + aggregated MCP indexes across all ecosystems | — | 4 |
-| `config/` | Sanitized Antigravity desktop, Antigravity CLI, VS Code Agent Host configs & manifests | — | 6 |
+| `config/` | Sanitized Antigravity desktop, Antigravity CLI, Atom mascot, VS Code Agent Host configs & manifests | — | 7 |
 | `automations/` | Generalized scheduled sidecar templates & local vault TF-IDF/vision linker | — | 3 |
 | `scripts/` | Windows PowerShell restore script (`install.ps1`) | — | 1 |
-| **Total** | | **1,002** | **10,796+** |
+| **Total** | | **1,003** | **10,801+** |
 
 ---
 
@@ -86,9 +86,9 @@ Full source included here AND cataloged in `config/marketplace-plugins.json`:
 ## Other Agent Ecosystems Included
 
 - **Antigravity Built-in (`builtin/` — 21 skills + `swarm`):** `agy-customizations`, `antigravity_guide`, `automation`, `conversations`, `document_deliverables`, `generative_ui`, `mcp-app-development`, `memory`, `migrate-agent-settings`, `migrate-workflows`, `native_swarm*`, `permissioned-github`, `plugin`, `run-workflow`, `swarm_*`, `theme`, `ui-plugin-navigation`.
-- **Standalone Skills (`skills/` — 14 skills):**
+- **Standalone Skills (`skills/` — 15 skills):**
   - **Awwwards & Motion Craft (10):** `awwwards-atlas`, `awwwards-design-md`, `awwwards-doctor`, `awwwards-inspiration`, `awwwards-motion-study`, `awwwards-section-loop`, `awwwards-setup`, `build-awwwards-quality-sites`, `motion-authoring`, `recreate`.
-  - **Web & Utility (4):** `anatomy` (`wheresryan22/anatomy`), `find-skills` (`vercel-labs/skills`), `vercel-react-best-practices`, `web-design-guidelines`.
+  - **Web, Customization & Utility (5):** `anatomy` (`wheresryan22/anatomy`), `atom-skin-creator`, `find-skills` (`vercel-labs/skills`), `vercel-react-best-practices`, `web-design-guidelines`.
 - **Android Studio (`android-studio/skills/` — 44 skills):** `adaptive`, `android-cli`, `android-for-cars-parked-apps`, `android-intent-security`, `android-jni-security`, `android-permissions-security`, `android-profiler`, `anr-audit-and-fix`, `appfunctions`, `camerax`, `display-glasses-with-jetpack-compose-glimmer`, `edge-to-edge`, `engage-sdk-integration`, `firebase-*` (10 skills), `glance-*`, `ios-to-android`, `jetpack-compose-performance`, `leanback-to-compose-tv-migration`, `media3-cast-integration`, `ml-kit-genai-*` (4 skills), `navigation-3`, `navigation-event`, `play-billing-library-version-upgrade`, `play-policy-insights`, `projected-hardware`, `r8-analyzer`, `restore-credentials`, `testing-setup`, `verified-email`, `wear-compose-m3`, `wear-widgets`.
 - **Cursor (`cursor/skills/` — 13 skills):** `babysit`, `canvas`, `create-hook`, `create-rule`, `create-skill`, `create-subagent`, `migrate-to-skills`, `sdk`, `shell`, `split-to-prs`, `statusline`, `update-cli-config`, `update-cursor-settings`.
 - **OpenInterpreter / Codex (`openinterpreter/` — 7 system skills + 62 plugins / 542 total skills):** System skills (`imagegen`, `openai-docs`, `plugin-creator`, `qa-testing`, `review-agent`, `skill-creator`, `skill-installer`) plus 62 full plugins (`adobe`, `airtable`, `atlassian-rovo`, `boltz-api-cli`, `build-ios-apps`, `build-macos-apps`, `build-web-apps`, `build-web-data-visualization`, `canva`, `chatcut`, `circleci`, `clickup`, `cloudflare`, `coderabbit`, `codex-security`, `consensus`, `creative-production`, `data-analytics`, `datadog`, `dropbox`, `expo`, `figma`, `game-studio`, `github`, `gmail`, `google-calendar`, `google-drive`, `granola`, `higgsfield`, `hyperframes`, `life-science-research`, `linear`, `lovable`, `magicpath`, `mixpanel-headless`, `monday-com`, `ngs-analysis`, `notion`, `nvidia`, `openai-ads-conversions`, `openai-developers`, `outlook-calendar`, `outlook-email`, `plugin-eval`, `posthog`, `product-design`, `public-equity-investing`, `remotion`, `sentry`, `sharepoint`, `shopify`, `slack`, `stripe`, `supabase`, `superpowers`, `teams`, `temporal`, `test-android-apps`, `twilio-developer-kit`, `vercel`, `zoom`, `zotero`).
