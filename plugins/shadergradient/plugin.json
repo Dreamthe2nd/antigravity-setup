@@ -1,0 +1,14 @@
+{
+  "name": "shadergradient",
+  "displayName": "ShaderGradient",
+  "version": "1.0.0",
+  "description": "Create animated, interactive 3D WebGL shader gradients in React, Next.js, Framer, and Figma.",
+  "author": "ruucm",
+  "homepage": "https://shadergradient.co",
+  "repository": "https://github.com/ruucm/shadergradient",
+  "suggestedPrompts": [
+    "Add an animated ShaderGradient hero background to my React app",
+    "Customize ShaderGradient colors, noise density, and camera angle",
+    "Render a ShaderGradient inside a React Three Fiber Canvas"
+  ]
+}

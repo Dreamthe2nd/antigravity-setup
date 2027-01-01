@@ -1,0 +1,14 @@
+{
+  "name": "animejs",
+  "displayName": "Anime.js",
+  "version": "1.0.0",
+  "description": "Lightweight JavaScript animation engine for CSS properties, SVG paths, DOM attributes, and JavaScript objects.",
+  "author": "Julian Garnier",
+  "homepage": "https://animejs.com",
+  "repository": "https://github.com/juliangarnier/anime",
+  "suggestedPrompts": [
+    "Create a staggered SVG line-drawing animation with Anime.js",
+    "Build a timeline sequence with spring physics in Anime.js",
+    "Animate CSS transforms and numeric counters using Anime.js"
+  ]
+}

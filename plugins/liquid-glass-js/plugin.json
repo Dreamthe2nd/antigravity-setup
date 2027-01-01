@@ -1,0 +1,13 @@
+{
+  "name": "liquid-glass-js",
+  "displayName": "Liquid Glass JS",
+  "version": "1.0.0",
+  "description": "Apple-inspired WebGL Liquid Glass UI effects library with real-time refraction, blur, and masking.",
+  "author": "dashersw",
+  "repository": "https://github.com/dashersw/liquid-glass-js",
+  "suggestedPrompts": [
+    "Add a Liquid Glass refraction overlay to my navigation bar",
+    "Configure real-time WebGL glass blur and masking with liquid-glass-js",
+    "Create a fallback CSS backdrop-filter style for devices without WebGL"
+  ]
+}

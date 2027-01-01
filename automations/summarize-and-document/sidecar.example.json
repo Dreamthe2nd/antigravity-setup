@@ -1,0 +1,13 @@
+{
+  "builtin": "schedule",
+  "args": [
+    "CRON_TZ=UTC 0 0 * * 2",
+    "--reuse-conversation",
+    "agentapi",
+    "new-conversation",
+    "--model=gemini-4-neon-high",
+    "--",
+    "On each run, review every unlinked Antigravity conversation, create a central hub for standalone chats (or a project hub + conversation hub for project chats), document each project and conversation with clean cross-links, and save them into your configured Obsidian vault(s). Include file paths and link project READMEs as separate documents when available. Each project document should explain what the project does, the architecture/approach, languages used, and problem-solving methodology."
+  ],
+  "display_name": "Summarize and document"
+}

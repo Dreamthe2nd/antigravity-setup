@@ -1,0 +1,51 @@
+{
+  "_comment": "Reference list of MCP servers provided automatically by installed Antigravity Marketplace plugins. Install the corresponding plugin from config/marketplace-plugins.json to enable each server.",
+  "pluginMcpServers": {
+    "canva": {
+      "plugin": "antigravity-plugins-partners/plugin/canva",
+      "serverUrl": "https://mcp.canva.com/mcp"
+    },
+    "figma": {
+      "plugin": "antigravity-plugins-partners/plugin/figma",
+      "serverUrl": "https://mcp.figma.com/mcp"
+    },
+    "gemini-api-docs": {
+      "plugin": "antigravity-plugins-official/plugin/gemini-api",
+      "serverUrl": "https://gemini-api-docs-mcp.dev"
+    },
+    "granola": {
+      "plugin": "antigravity-plugins-partners/plugin/granola",
+      "serverUrl": "https://mcp.granola.ai/mcp"
+    },
+    "mobbin": {
+      "plugin": "antigravity-plugins-partners/plugin/mobbin",
+      "serverUrl": "https://api.mobbin.com/mcp"
+    },
+    "netlify": {
+      "plugin": "antigravity-plugins-partners/plugin/netlify",
+      "serverUrl": "https://mcp.netlify.com/mcp"
+    },
+    "scientific-literature": {
+      "plugin": "antigravity-plugins-official/plugin/scientific-literature",
+      "servers": ["citations_viewer_mcp", "dataset_viewer"],
+      "transport": "local-sidecar"
+    },
+    "spacefast": {
+      "plugin": "antigravity-plugins-partners/plugin/spacefast",
+      "serverUrl": "https://mcp.spacefast.com"
+    },
+    "structural-biology": {
+      "plugin": "antigravity-plugins-official/plugin/structural-biology",
+      "servers": ["structure_viewer"],
+      "transport": "local-sidecar"
+    },
+    "virustotal": {
+      "plugin": "antigravity-plugins-partners/plugin/virustotal",
+      "serverUrl": "https://ai.virustotal.com/mcp"
+    },
+    "wispr-flow": {
+      "plugin": "antigravity-plugins-partners/plugin/wispr-flow",
+      "serverUrl": "https://api.wisprflow.ai/connect/mcp"
+    }
+  }
+}

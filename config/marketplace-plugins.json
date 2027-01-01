@@ -1,0 +1,482 @@
+[
+  {
+    "name": "android-cli-plugin",
+    "id": "antigravity-plugins-official/plugin/android-cli-plugin",
+    "marketplace": "antigravity-plugins-official",
+    "version": "1.0.16625370",
+    "description": "Core tools and knowledge required to develop for Android.",
+    "hasMcp": false,
+    "skills": [
+      "compose-preview",
+      "device-hub",
+      "references"
+    ]
+  },
+  {
+    "name": "canva",
+    "id": "antigravity-plugins-partners/plugin/canva",
+    "marketplace": "antigravity-plugins-partners",
+    "version": "1.2.0-agy.6746c964",
+    "description": "Create, edit, review, resize, and brand-check Canva designs with the Canva MCP server.",
+    "hasMcp": true,
+    "skills": [
+      "canva-agent-guide",
+      "canva-autofill",
+      "canva-brand-check",
+      "canva-bulk-create",
+      "canva-cli",
+      "canva-create-flyer",
+      "canva-design-feedback",
+      "canva-edit-design",
+      "canva-implement-feedback",
+      "canva-instagram-post",
+      "canva-product-ad",
+      "canva-resize-for-social-media",
+      "canva-social-media-campaign",
+      "canva-template-autofill-setup",
+      "canva-thumbnail-maker"
+    ]
+  },
+  {
+    "name": "chemistry",
+    "id": "antigravity-plugins-official/plugin/chemistry",
+    "marketplace": "antigravity-plugins-official",
+    "version": "1.1.0",
+    "description": "Tools to work with molecules, their properties, and the data associated with them.",
+    "hasMcp": false,
+    "skills": [
+      "chembl_database",
+      "cheminformatics_cofolding",
+      "cheminformatics_core",
+      "cheminformatics_doc2mol",
+      "cheminformatics_ml",
+      "cheminformatics_physics",
+      "cheminformatics_reactions",
+      "credentials",
+      "literature_search_openalex",
+      "pubchem_database",
+      "pubmed_database",
+      "rdkit_general",
+      "uv",
+      "workflow_skill_creator"
+    ]
+  },
+  {
+    "name": "figma",
+    "id": "antigravity-plugins-partners/plugin/figma",
+    "marketplace": "antigravity-plugins-partners",
+    "version": "2.2.239-agy.82ddeba0",
+    "description": "Turn Figma designs into production code, map components with Code Connect, and create or edit Figma files in Antigravity.",
+    "hasMcp": true,
+    "skills": [
+      "figma-3d-transforms",
+      "figma-code-connect",
+      "figma-code-workflows",
+      "figma-create-new-file",
+      "figma-design-to-code",
+      "figma-generate-design",
+      "figma-generate-diagram",
+      "figma-generate-library",
+      "figma-generative-plugins",
+      "figma-implement-motion",
+      "figma-shaders",
+      "figma-spec",
+      "figma-swiftui",
+      "figma-use",
+      "figma-use-figjam",
+      "figma-use-motion",
+      "figma-use-slides",
+      "figma-weave-workflows"
+    ]
+  },
+  {
+    "name": "firebase",
+    "id": "antigravity-plugins-official/plugin/firebase",
+    "marketplace": "antigravity-plugins-official",
+    "version": "1.0.3-agy.d2375b50",
+    "description": "Prototype, build & run modern apps that users love with Firebase's backend, AI, and operational infrastructure.",
+    "hasMcp": false,
+    "skills": [
+      "extension_to_functions_codebase",
+      "firebase_ai_logic_basics",
+      "firebase_app_hosting_basics",
+      "firebase_auth_basics",
+      "firebase_basics",
+      "firebase_crashlytics",
+      "firebase_data_connect_basics",
+      "firebase_firestore",
+      "firebase_hosting_basics",
+      "firebase_remote_config_basics",
+      "firebase_security_rules_auditor",
+      "firestore_rules_creation",
+      "xcode_project_setup"
+    ]
+  },
+  {
+    "name": "gcalendar",
+    "id": "antigravity-plugins-official/plugin/gcalendar",
+    "marketplace": "antigravity-plugins-official",
+    "version": "0.0.11",
+    "description": "Check availability, schedule events, and RSVP.",
+    "hasMcp": false,
+    "skills": [
+      "gcalendar"
+    ]
+  },
+  {
+    "name": "gdocs",
+    "id": "antigravity-plugins-official/plugin/gdocs",
+    "marketplace": "antigravity-plugins-official",
+    "version": "0.0.12",
+    "description": "Read, draft, and edit docs.",
+    "hasMcp": false,
+    "skills": [
+      "gdocs"
+    ]
+  },
+  {
+    "name": "gdrive",
+    "id": "antigravity-plugins-official/plugin/gdrive",
+    "marketplace": "antigravity-plugins-official",
+    "version": "0.0.13",
+    "description": "Search, upload, download, and share files.",
+    "hasMcp": false,
+    "skills": [
+      "gdrive"
+    ]
+  },
+  {
+    "name": "gemini-api",
+    "id": "antigravity-plugins-official/plugin/gemini-api",
+    "marketplace": "antigravity-plugins-official",
+    "version": "2.16.0",
+    "description": "Build applications and shell workflows with the Gemini Interactions API, Decisions API, Live API, Embeddings and File Search RAG, Genie 4 interactive worlds, and Gemini API CLI, including text, image, video, speech, and music generation, managed agents, and real-time multimodal streaming.",
+    "hasMcp": true,
+    "skills": [
+      "gemini-api-cli",
+      "gemini-api-dev",
+      "gemini-embeddings-rag",
+      "gemini-live-api-dev",
+      "gemini-omni-flash-api",
+      "genie-4-live-world"
+    ]
+  },
+  {
+    "name": "genomics",
+    "id": "antigravity-plugins-official/plugin/genomics",
+    "marketplace": "antigravity-plugins-official",
+    "version": "1.1.0",
+    "description": "AlphaGenome and major genetics databases to analyze DNA variants, gene regulation, and links between genes and disease.",
+    "hasMcp": false,
+    "skills": [
+      "alphagenome_atlas_website_links",
+      "alphagenome_model",
+      "alphagenome_variant_impact_score",
+      "clinvar_database",
+      "credentials",
+      "dbsnp_database",
+      "embl_ebi_ols",
+      "encode_ccres_database",
+      "ensembl_database",
+      "gnomad_database",
+      "gtex_database",
+      "jaspar_database",
+      "opentargets_database",
+      "quickgo_database",
+      "ucsc_conservation_and_tfbs",
+      "unibind_database",
+      "uv",
+      "workflow_skill_creator"
+    ]
+  },
+  {
+    "name": "gmail",
+    "id": "antigravity-plugins-official/plugin/gmail",
+    "marketplace": "antigravity-plugins-official",
+    "version": "0.0.10",
+    "description": "Search, read, draft, and send emails in Gmail.",
+    "hasMcp": false,
+    "skills": [
+      "gmail"
+    ]
+  },
+  {
+    "name": "granola",
+    "id": "antigravity-plugins-partners/plugin/granola",
+    "marketplace": "antigravity-plugins-partners",
+    "version": "1.0.0",
+    "description": "The AI notepad for meetings. Connect to your meeting history and use your conversation context to get things done.",
+    "hasMcp": true,
+    "skills": []
+  },
+  {
+    "name": "gsheets",
+    "id": "antigravity-plugins-official/plugin/gsheets",
+    "marketplace": "antigravity-plugins-official",
+    "version": "0.0.10",
+    "description": "Read, write, and format spreadsheets.",
+    "hasMcp": false,
+    "skills": [
+      "gsheets"
+    ]
+  },
+  {
+    "name": "gslides",
+    "id": "antigravity-plugins-official/plugin/gslides",
+    "marketplace": "antigravity-plugins-official",
+    "version": "0.0.11",
+    "description": "Read, edit, and export presentations.",
+    "hasMcp": false,
+    "skills": [
+      "gslides"
+    ]
+  },
+  {
+    "name": "human-robot-interaction",
+    "id": "antigravity-plugins-official/plugin/human-robot-interaction",
+    "marketplace": "antigravity-plugins-official",
+    "version": "0.2.0",
+    "description": "Human-robot interaction (HRI) skills for expressive robot gestures, video-guided gesture imitation in MuJoCo, and social robotics workflows.",
+    "hasMcp": false,
+    "skills": [
+      "gesture-refinement"
+    ]
+  },
+  {
+    "name": "mobbin",
+    "id": "antigravity-plugins-partners/plugin/mobbin",
+    "marketplace": "antigravity-plugins-partners",
+    "version": "1.5.0",
+    "description": "Give your AI agent 600,000+ real app screens, and the skills to use them. Includes the Mobbin MCP and a skill that redesigns your screen from patterns real apps ship, in your own design system, with the references behind every change.",
+    "hasMcp": true,
+    "skills": [
+      "best-practices",
+      "plain-writing",
+      "redesign-screen",
+      "search"
+    ]
+  },
+  {
+    "name": "modern-web-guidance-plugin",
+    "id": "antigravity-plugins-official/plugin/modern-web-guidance-plugin",
+    "marketplace": "antigravity-plugins-official",
+    "version": "1.0.5",
+    "description": "Keep your coding agent up to date with the latest web best practices.",
+    "hasMcp": false,
+    "skills": [
+      "chrome-extensions",
+      "modern-web-guidance"
+    ]
+  },
+  {
+    "name": "netlify",
+    "id": "antigravity-plugins-partners/plugin/netlify",
+    "marketplace": "antigravity-plugins-partners",
+    "version": "1.9.1",
+    "description": "Build and deploy on Netlify: functions, edge functions, blobs, database, identity, forms, image CDN, caching, and AI Gateway, plus the Netlify MCP server.",
+    "hasMcp": true,
+    "skills": [
+      "netlify-access-control",
+      "netlify-agent-runner",
+      "netlify-ai-gateway",
+      "netlify-blobs",
+      "netlify-caching",
+      "netlify-config",
+      "netlify-database",
+      "netlify-deploy",
+      "netlify-edge-functions",
+      "netlify-forms",
+      "netlify-frameworks",
+      "netlify-functions",
+      "netlify-identity",
+      "netlify-image-cdn",
+      "netlify-mcp-servers",
+      "netlify-server"
+    ]
+  },
+  {
+    "name": "robotics-hardware-design",
+    "id": "antigravity-plugins-official/plugin/robotics-hardware-design",
+    "marketplace": "antigravity-plugins-official",
+    "version": "0.2.0",
+    "description": "Design, verify, and build 3D-printable robot tools, fixtures, scenes, and articulated desktop robots in MuJoCo with fail-early checks and hobbyist build packs.",
+    "hasMcp": false,
+    "skills": [
+      "hardware-skill-codesign",
+      "printable-cad-to-mujoco"
+    ]
+  },
+  {
+    "name": "robotics-overview",
+    "id": "antigravity-plugins-official/plugin/robotics-overview",
+    "marketplace": "antigravity-plugins-official",
+    "version": "0.2.0",
+    "description": "Overview and routing guide for the Antigravity Robotics plugin suite and companion CAD and Simulation plugin, plus a skill for packaging and sharing robotics demos.",
+    "hasMcp": false,
+    "skills": [
+      "robotics-overview",
+      "share-example"
+    ]
+  },
+  {
+    "name": "robotics-planning-and-control",
+    "id": "antigravity-plugins-official/plugin/robotics-planning-and-control",
+    "marketplace": "antigravity-plugins-official",
+    "version": "0.2.0",
+    "description": "Bring up, calibrate, perceive, plan, and control real and simulated robots: 3D localization, IK, collision-free motion planning, visual servoing, pick-and-place, live REPL, and safety rules.",
+    "hasMcp": false,
+    "skills": [
+      "charuco-calibration",
+      "fr3-duo-control",
+      "i2rt-yam-bringup",
+      "i2rt-yam-ik",
+      "iteration",
+      "motion-planning",
+      "pick-and-place",
+      "rgb-object-localization",
+      "robot-repl",
+      "so101-bringup",
+      "visual-servoing",
+      "workspace-calibration",
+      "xlerobot-bringup"
+    ]
+  },
+  {
+    "name": "robotics-simulation",
+    "id": "antigravity-plugins-official/plugin/robotics-simulation",
+    "marketplace": "antigravity-plugins-official",
+    "version": "0.2.0",
+    "description": "Build and inspect live MuJoCo Studio simulations, author and audit 3D assets in Blender, run system identification, train GPU RL policies, and stress-test sim-to-real controllers.",
+    "hasMcp": false,
+    "skills": [
+      "accelerated",
+      "blender-creation",
+      "gui",
+      "mujoco-audit",
+      "mujoco-playground",
+      "mujoco-playground-rl",
+      "mujoco-showcase-shot",
+      "mujoco-studio-sidecar",
+      "parity",
+      "python",
+      "rendering",
+      "sim2real-gauntlet",
+      "sim2real-iteration",
+      "spec_editing",
+      "studio",
+      "sysid-excitation",
+      "task-studio"
+    ]
+  },
+  {
+    "name": "science-overview",
+    "id": "antigravity-plugins-official/plugin/science-overview",
+    "marketplace": "antigravity-plugins-official",
+    "version": "1.0.2",
+    "description": "Antigravity for science highlights, and an overview of the main science plugins.",
+    "hasMcp": false,
+    "skills": [
+      "science_overview"
+    ]
+  },
+  {
+    "name": "scientific-literature",
+    "id": "antigravity-plugins-official/plugin/scientific-literature",
+    "marketplace": "antigravity-plugins-official",
+    "version": "1.1.0",
+    "description": "Search, synthesize, and review scientific literature, clinical trials, and preprints.",
+    "hasMcp": true,
+    "skills": [
+      "citation_check_viewer",
+      "citation_checker",
+      "clinical_trials_database",
+      "credentials",
+      "curated_dataset_viewer",
+      "dataset_curator",
+      "literature_search_arxiv",
+      "literature_search_biorxiv",
+      "literature_search_europepmc",
+      "literature_search_openalex",
+      "map_ncbi_taxonomy",
+      "map_uberon",
+      "openfda_database",
+      "paper_finder",
+      "paper_processing",
+      "predictingthepast",
+      "pubmed_database",
+      "uv",
+      "workflow_skill_creator"
+    ]
+  },
+  {
+    "name": "spacefast",
+    "id": "antigravity-plugins-partners/plugin/spacefast",
+    "marketplace": "antigravity-plugins-partners",
+    "version": "0.10.0",
+    "description": "Turn an idea into a website, dashboard, report, or small web tool you can share. Build it in chat or bring your own work, and publish it with Spacefast.",
+    "hasMcp": true,
+    "skills": [
+      "apply-design-system",
+      "build-website",
+      "custom-domain",
+      "edit-space",
+      "fix-deployment",
+      "import-design-system",
+      "moderate-show-and-tell",
+      "setup",
+      "share-space",
+      "show-and-tell",
+      "spacefast",
+      "update-design",
+      "verify-design-system"
+    ]
+  },
+  {
+    "name": "structural-biology",
+    "id": "antigravity-plugins-official/plugin/structural-biology",
+    "marketplace": "antigravity-plugins-official",
+    "version": "1.3.0",
+    "description": "Tools to analyze protein sequence, structure, function, interactions, and pathways.",
+    "hasMcp": true,
+    "skills": [
+      "alphafold_database_fetch_and_analyze",
+      "alphafold_kinome",
+      "alphafold3",
+      "biomolecular_structure_viewer",
+      "credentials",
+      "foldseek_structural_search",
+      "human_protein_atlas_database",
+      "interpro_database",
+      "ncbi_sequence_fetch",
+      "pdb_database",
+      "protein_sequence_msa",
+      "protein_sequence_similarity_search",
+      "pymol",
+      "reactome_database",
+      "string_database",
+      "uniprot_database",
+      "uv",
+      "workflow_skill_creator"
+    ]
+  },
+  {
+    "name": "virustotal",
+    "id": "antigravity-plugins-partners/plugin/virustotal",
+    "marketplace": "antigravity-plugins-partners",
+    "version": "0.1.1",
+    "description": "Investigate files, URLs, domains and IP addresses with VirusTotal threat intelligence, analysis and submission recovery.",
+    "hasMcp": true,
+    "skills": [
+      "threat-intelligence"
+    ]
+  },
+  {
+    "name": "wispr-flow",
+    "id": "antigravity-plugins-partners/plugin/wispr-flow",
+    "marketplace": "antigravity-plugins-partners",
+    "version": "1.0.0",
+    "description": "Search and read your Wispr Flow meeting notes, transcripts, scratchpad notes, and calendar events. Read-only access to your own account.",
+    "hasMcp": true,
+    "skills": []
+  }
+]

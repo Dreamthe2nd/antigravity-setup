@@ -1,0 +1,13 @@
+{
+  "name": "motionsites-ai",
+  "displayName": "MotionSites.ai",
+  "version": "1.0.0",
+  "description": "Curated prompt patterns from the MotionSites.ai Prompt Library for generating high-craft animated landing pages, hero sections, and SaaS interfaces.",
+  "author": "xiiiabu",
+  "repository": "https://github.com/xiiiabu/motionsites.ai",
+  "suggestedPrompts": [
+    "Generate an animated SaaS hero section using MotionSites.ai prompt patterns",
+    "Design a motion-first landing page layout with staggered reveals and scroll choreography",
+    "Adapt a MotionSites.ai prompt structure for React, Tailwind, and Motion"
+  ]
+}

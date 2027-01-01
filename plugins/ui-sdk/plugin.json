@@ -1,0 +1,14 @@
+{
+  "name": "ui-sdk",
+  "displayName": "Vercel UI SDK",
+  "version": "1.0.0",
+  "description": "Headless UI behaviors (@ui-sdk/core) for keyboard navigation, focus, selection, popups, drag-and-drop, and ARIA across React, Vue, Svelte, Solid, and Web Components.",
+  "author": "Vercel Labs",
+  "homepage": "https://ui-sdk.dev",
+  "repository": "https://github.com/vercel-labs/ui",
+  "suggestedPrompts": [
+    "Build an accessible popup and typeahead selector using @ui-sdk/core",
+    "Add keyboard navigation and focus management with Vercel UI SDK",
+    "Create a drag-and-drop list using @ui-sdk/core behaviors"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "taste-skill",
+  "displayName": "Taste Skill",
+  "version": "1.0.0",
+  "description": "Agent skills that give coding agents visual taste: art direction, reference images, and browser verification instead of generic AI pages.",
+  "author": "Leonxlnx",
+  "homepage": "https://tasteskill.dev",
+  "repository": "https://github.com/Leonxlnx/taste-skill",
+  "suggestedPrompts": [
+    "Apply Taste Skill art direction to design a standout landing page",
+    "Establish visual references and typography direction before coding",
+    "Review my rendered UI in the browser against Taste Skill standards"
+  ]
+}

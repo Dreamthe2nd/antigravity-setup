@@ -1,0 +1,14 @@
+{
+  "name": "react-three-fiber",
+  "displayName": "React Three Fiber",
+  "version": "1.0.0",
+  "description": "React renderer for Three.js for building declarative, interactive 3D WebGL/WebGPU scenes in React and Next.js.",
+  "author": "Poimandres",
+  "homepage": "https://docs.pmnd.rs/react-three-fiber",
+  "repository": "https://github.com/pmndrs/react-three-fiber",
+  "suggestedPrompts": [
+    "Set up a responsive React Three Fiber Canvas with lighting and OrbitControls",
+    "Optimize a Three.js scene in R3F using instancing and useFrame",
+    "Add a custom GLSL shader material to a React Three Fiber mesh"
+  ]
+}

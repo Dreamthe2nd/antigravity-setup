@@ -1,0 +1,14 @@
+{
+  "name": "curtainsjs",
+  "displayName": "curtains.js",
+  "version": "1.0.0",
+  "description": "Lightweight vanilla WebGL library that turns HTML DOM elements (images, videos, canvases) into interactive textured WebGL planes.",
+  "author": "Martin Laxenaire",
+  "homepage": "https://www.curtainsjs.com/",
+  "repository": "https://github.com/martinlaxenaire/curtainsjs",
+  "suggestedPrompts": [
+    "Turn HTML images into wavy WebGL planes on scroll with curtains.js",
+    "Sync curtains.js scroll offsets with Lenis smooth scrolling",
+    "Add a custom post-processing shader pass in curtains.js"
+  ]
+}

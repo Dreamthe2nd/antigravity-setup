@@ -1,0 +1,14 @@
+{
+  "name": "barbajs",
+  "displayName": "Barba.js",
+  "version": "1.0.0",
+  "description": "Create fluid, smooth PJAX page transitions between multi-page website routes without full browser reloads.",
+  "author": "Barba.js",
+  "homepage": "https://barba.js.org/",
+  "repository": "https://github.com/barbajs/barba",
+  "suggestedPrompts": [
+    "Set up Barba.js data-barba wrapper and container markup for smooth page transitions",
+    "Animate leave and enter page transitions in Barba.js using GSAP",
+    "Re-initialize Lenis and scroll animations after a Barba.js transition"
+  ]
+}

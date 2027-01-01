@@ -1,0 +1,18 @@
+{
+  "imports": [
+    {
+      "name": "superpowers",
+      "source": "antigravity",
+      "components": [
+        "skills"
+      ]
+    },
+    {
+      "name": "obsidian",
+      "source": "antigravity",
+      "components": [
+        "skills"
+      ]
+    }
+  ]
+}

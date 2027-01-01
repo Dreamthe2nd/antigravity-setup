@@ -1,0 +1,13 @@
+{
+  "name": "postprocessing",
+  "displayName": "Postprocessing",
+  "version": "1.0.0",
+  "description": "High-performance Three.js post-processing library with automatic effect merging (Bloom, Depth of Field, Chromatic Aberration, Tone Mapping).",
+  "author": "Poimandres",
+  "repository": "https://github.com/pmndrs/postprocessing",
+  "suggestedPrompts": [
+    "Add selective Bloom and ToneMapping to my React Three Fiber scene",
+    "Set up EffectComposer and EffectPass in vanilla Three.js with postprocessing",
+    "Write a custom Effect subclass for pmndrs/postprocessing"
+  ]
+}

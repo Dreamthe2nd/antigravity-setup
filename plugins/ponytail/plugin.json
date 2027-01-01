@@ -1,0 +1,14 @@
+{
+  "name": "ponytail",
+  "displayName": "Ponytail",
+  "version": "1.0.0",
+  "description": "Makes your AI agent think like the laziest senior dev in the room: cut unnecessary abstractions, audit code debt, and ship simpler code.",
+  "author": "Dietrich Gebert",
+  "homepage": "https://ponytail.dev",
+  "repository": "https://github.com/dietrichgebert/ponytail",
+  "suggestedPrompts": [
+    "Run a Ponytail audit to find over-engineered code I can delete",
+    "Review my PR through Ponytail to eliminate unnecessary complexity",
+    "Check technical debt and simplification gains with Ponytail"
+  ]
+}

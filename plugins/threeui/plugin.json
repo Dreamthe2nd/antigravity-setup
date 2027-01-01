@@ -1,0 +1,14 @@
+{
+  "name": "threeui",
+  "displayName": "ThreeUI",
+  "version": "1.0.0",
+  "description": "Open-source ThreeUI Community catalog of interactive Three.js / WebGL UI components with live controls and variants.",
+  "author": "MengTo",
+  "homepage": "https://threeui.com",
+  "repository": "https://github.com/MengTo/threeui",
+  "suggestedPrompts": [
+    "Integrate a ThreeUI Community interactive 3D component into my landing page",
+    "Customize ThreeUI shader controls and dark/light theme variants",
+    "Optimize a ThreeUI WebGL canvas for mobile performance"
+  ]
+}

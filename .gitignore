@@ -1,0 +1,24 @@
+# Local secrets & live configs (commit *.example.json templates only)
+.env
+.env.*
+mcp_config.json
+config.json
+sidecar.json
+*.pem
+*.key
+*secret*
+*credentials*
+
+# Generated caches & vault digests
+content_index_cache.json
+vault_digest.txt
+
+# OS & build artifacts
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

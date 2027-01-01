@@ -1,0 +1,14 @@
+{
+  "name": "kokonutui",
+  "displayName": "Kokonut UI",
+  "version": "1.0.0",
+  "description": "100+ open-source React components for AI chat and agents built with Tailwind CSS, Motion, and shadcn/ui.",
+  "author": "Kokonut Labs",
+  "homepage": "https://kokonutui.com",
+  "repository": "https://github.com/kokonut-labs/kokonutui",
+  "suggestedPrompts": [
+    "Install a Kokonut UI AI chat input component via shadcn CLI",
+    "Browse and add an animated card component from Kokonut UI",
+    "Style a Kokonut UI agent interface with Tailwind CSS and Motion"
+  ]
+}

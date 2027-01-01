@@ -1,0 +1,11 @@
+{
+  "name": "instagram-motion-reels",
+  "displayName": "Instagram Motion Reels",
+  "version": "1.1.0",
+  "description": "Actionable UI animation rules, web logo-reveal choreography, and React developer portfolio intro patterns distilled from curated Instagram motion design reels.",
+  "suggestedPrompts": [
+    "Audit my UI micro-interactions against all 19 Expensive UI Motion rules",
+    "Build an SVG/GSAP logo reveal animation using motion-design craft patterns",
+    "Create a choreographed React developer portfolio intro animation"
+  ]
+}

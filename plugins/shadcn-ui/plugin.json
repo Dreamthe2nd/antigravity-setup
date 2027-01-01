@@ -1,0 +1,14 @@
+{
+  "name": "shadcn-ui",
+  "displayName": "shadcn/ui",
+  "version": "1.0.0",
+  "description": "Official shadcn/ui skills for managing composable, accessible React components, registries, and migrating Radix primitives to Base UI.",
+  "author": "shadcn",
+  "homepage": "https://ui.shadcn.com",
+  "repository": "https://github.com/shadcn-ui/ui",
+  "suggestedPrompts": [
+    "Initialize shadcn/ui and add Dialog, Command, and Form components",
+    "Configure a custom shadcn/ui registry in components.json",
+    "Migrate my shadcn/ui Radix components to Base UI primitives"
+  ]
+}

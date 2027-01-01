@@ -1,0 +1,14 @@
+{
+  "name": "watermelon-ui",
+  "displayName": "Watermelon UI",
+  "version": "1.0.0",
+  "description": "Official Watermelon UI skills for building animated UI components, blocks, dashboards, and higher-craft interfaces.",
+  "author": "WatermelonCorp",
+  "homepage": "https://ui.watermelon.sh",
+  "repository": "https://github.com/WatermelonCorp/watermelon-platform",
+  "suggestedPrompts": [
+    "Build an animated dashboard block using Watermelon UI patterns",
+    "Apply Watermelon UI's make-interfaces-feel-better checklist to my page",
+    "Add a Watermelon UI component to my Next.js project"
+  ]
+}

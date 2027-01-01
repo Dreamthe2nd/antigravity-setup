@@ -1,0 +1,14 @@
+{
+  "name": "ogl",
+  "displayName": "OGL",
+  "version": "1.0.0",
+  "description": "Minimal, low-abstraction WebGL library for high-performance custom shaders and lightweight 3D graphics.",
+  "author": "oframe",
+  "homepage": "https://oframe.github.io/ogl/examples",
+  "repository": "https://github.com/oframe/ogl",
+  "suggestedPrompts": [
+    "Create a fullscreen GLSL fragment shader background with OGL Triangle",
+    "Build a lightweight 3D mesh scene with OGL Renderer, Camera, and Program",
+    "Implement a custom OGL Post-processing pass with minimal bundle size"
+  ]
+}

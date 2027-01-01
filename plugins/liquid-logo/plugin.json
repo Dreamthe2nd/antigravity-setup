@@ -1,0 +1,14 @@
+{
+  "name": "liquid-logo",
+  "displayName": "Liquid Logo",
+  "version": "1.0.0",
+  "description": "Real-time browser WebGL shader tool and component pattern for creating animated liquid-metal logos from SVGs or images.",
+  "author": "collidingScopes",
+  "homepage": "https://collidingscopes.github.io/liquid-logo/",
+  "repository": "https://github.com/collidingScopes/liquid-logo",
+  "suggestedPrompts": [
+    "Convert my SVG logo into a real-time liquid metal WebGL animation",
+    "Tune chrome reflection, liquid distortion, and speed for a liquid-logo shader",
+    "Embed a liquid-metal logo hero element with a static SVG fallback"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "golden-horizon-logo",
+  "label": "Golden Horizon (AGY Logo)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#110e0d",
+    "foreground": "#f7efe2",
+    "primary": "#f0b94b",
+    "primaryForeground": "#110e0d",
+    "codeForeground": "#66d9e8",
+    "sidebar": "#0c0a09",
+    "card": "#1a1513",
+    "homeGlow": "#f0b94b38",
+    "border": "#f0b94b24",
+    "cardBorder": "#f0b94b3a",
+    "link": "#5cd6e6",
+    "success": "#63d49b",
+    "warning": "#f5b841",
+    "error": "#f27474",
+    "sidebarStrong": "#080605",
+    "cardStrong": "#211b18",
+    "borderStrong": "#f0b94b4d",
+    "cardBorderStrong": "#f0b94b66"
+  },
+  "syntax": {
+    "comment": "#9a8d80",
+    "punctuation": "#b5a89a",
+    "property": "#7dd3fc",
+    "deleted": "#f27474",
+    "inserted": "#63d49b",
+    "tag": "#f29b63",
+    "constant": "#f6c967",
+    "number": "#f5b349",
+    "string": "#8fd99e",
+    "attrName": "#f0b94b",
+    "builtin": "#66d9e8",
+    "operator": "#9edce6",
+    "variable": "#f7efe2",
+    "attrValue": "#8fd99e",
+    "keyword": "#d4a5ff",
+    "function": "#66d9e8",
+    "className": "#f7d07a",
+    "regex": "#ff9666"
+  },
+  "wallpapers": {
+    "chat": {
+      "src": "assets/golden-horizon.jpg",
+      "rendering": "auto",
+      "opacity": 0.18
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "vengeance-ui",
+  "displayName": "VengeanceUI",
+  "version": "1.0.0",
+  "description": "Copy-and-paste animated React and Tailwind CSS landing page components from VengeanceUI.",
+  "author": "Ashutoshx7",
+  "homepage": "https://www.vengenceui.com/",
+  "repository": "https://github.com/Ashutoshx7/VengeanceUI",
+  "suggestedPrompts": [
+    "Build a landing page hero using VengeanceUI animated components",
+    "Adapt a VengeanceUI component to match my Tailwind v4 design tokens",
+    "Add subtle entrance animations from VengeanceUI with reduced-motion support"
+  ]
+}

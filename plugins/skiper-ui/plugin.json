@@ -1,0 +1,13 @@
+{
+  "name": "skiper-ui",
+  "displayName": "Skiper UI",
+  "version": "1.0.0",
+  "description": "Uncommon animated UI components for shadcn/ui built with Next.js, Tailwind CSS, and Motion via the @skiper-ui registry.",
+  "author": "Gxuri",
+  "homepage": "https://skiper-ui.com",
+  "suggestedPrompts": [
+    "Install a Skiper UI component using npx shadcn add @skiper-ui/...",
+    "Add a Dynamic Island or Image Reveal interaction from Skiper UI",
+    "Customize a Skiper UI component's Tailwind theme and Motion springs"
+  ]
+}

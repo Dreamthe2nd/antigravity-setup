@@ -1,0 +1,14 @@
+{
+  "name": "impeccable",
+  "displayName": "Impeccable",
+  "version": "1.0.0",
+  "description": "The design vocabulary for your coding agent: steer with polish and bolder, review with critique and audit, and catch AI slop before it ships.",
+  "author": "Paul Bakaus",
+  "homepage": "https://impeccable.style",
+  "repository": "https://github.com/pbakaus/impeccable",
+  "suggestedPrompts": [
+    "Critique and polish this page with Impeccable to eliminate AI slop",
+    "Make my hero section bolder and improve visual hierarchy",
+    "Audit my UI for spacing, typography, and craft issues"
+  ]
+}

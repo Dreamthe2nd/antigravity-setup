@@ -1,0 +1,14 @@
+{
+  "name": "react-bits",
+  "displayName": "React Bits",
+  "version": "1.0.0",
+  "description": "Animated, interactive React & Next.js components installed via the @react-bits shadcn registry (SplitText, text animations, backgrounds, and micro-interactions).",
+  "author": "DavidHDev",
+  "homepage": "https://reactbits.dev",
+  "repository": "https://github.com/DavidHDev/react-bits",
+  "suggestedPrompts": [
+    "Add the React Bits SplitText animation to my hero heading",
+    "Install a React Bits animated background using the shadcn CLI",
+    "Convert a React Bits JS-CSS component to TypeScript and Tailwind"
+  ]
+}

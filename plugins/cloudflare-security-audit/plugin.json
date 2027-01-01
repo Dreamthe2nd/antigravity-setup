@@ -1,0 +1,13 @@
+{
+  "name": "cloudflare-security-audit",
+  "displayName": "Cloudflare Security Audit",
+  "version": "1.0.0",
+  "description": "Multi-phase security audit skill by Cloudflare with independently verified, machine-readable vulnerability findings.",
+  "author": "Cloudflare",
+  "repository": "https://github.com/cloudflare/security-audit-skill",
+  "suggestedPrompts": [
+    "Run a multi-phase Cloudflare security audit on this repository",
+    "Verify suspected security findings and generate a structured report",
+    "Audit authentication, authorization, and input validation boundaries"
+  ]
+}

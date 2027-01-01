@@ -1,0 +1,14 @@
+{
+  "name": "lenis",
+  "displayName": "Lenis",
+  "version": "1.0.0",
+  "description": "Smooth scrolling library by Darkroom Engineering that preserves native scrollbars, accessibility, and syncs cleanly with GSAP ScrollTrigger and WebGL.",
+  "author": "Darkroom Engineering",
+  "homepage": "https://lenis.dev",
+  "repository": "https://github.com/darkroomengineering/lenis",
+  "suggestedPrompts": [
+    "Set up Lenis smooth scrolling in Next.js with lenis/react",
+    "Sync Lenis with GSAP ScrollTrigger using gsap.ticker",
+    "Prevent Lenis from hijacking scroll inside a modal using data-lenis-prevent"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "r3f-scroll-rig",
+  "displayName": "R3F Scroll Rig",
+  "version": "1.0.0",
+  "description": "React Three Fiber scroll-rig for syncing 3D WebGL meshes with HTML DOM elements and smooth scrolling.",
+  "author": "14islands",
+  "repository": "https://github.com/14islands/r3f-scroll-rig",
+  "suggestedPrompts": [
+    "Set up GlobalCanvas and UseCanvas with @14islands/r3f-scroll-rig",
+    "Sync a Three.js shader mesh to a DOM image element using ScrollScene",
+    "Combine r3f-scroll-rig with Lenis smooth scrolling"
+  ]
+}

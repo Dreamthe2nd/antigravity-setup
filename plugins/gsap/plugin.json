@@ -1,0 +1,14 @@
+{
+  "name": "gsap",
+  "displayName": "GSAP",
+  "version": "1.0.0",
+  "description": "Official GreenSock Animation Platform (GSAP) skills covering core tweens, timelines, ScrollTrigger, React (useGSAP), frameworks, plugins, utils, and performance.",
+  "author": "GreenSock",
+  "homepage": "https://gsap.com",
+  "repository": "https://github.com/greensock/gsap-skills",
+  "suggestedPrompts": [
+    "Build a pinned ScrollTrigger storytelling section with GSAP",
+    "Animate React components safely using useGSAP and cleanup",
+    "Optimize a complex GSAP timeline for 60fps performance"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "hallmark",
+  "displayName": "Hallmark",
+  "version": "1.0.0",
+  "description": "Anti-AI-slop design skill for crafting distinctive, editorial-quality web interfaces with intentional typography and layout.",
+  "author": "Hassan El Mghari",
+  "homepage": "https://www.usehallmark.com/",
+  "repository": "https://github.com/nutlope/hallmark",
+  "suggestedPrompts": [
+    "Redesign this generic dashboard using Hallmark anti-slop principles",
+    "Build a distinctive landing page with Hallmark craft standards",
+    "Review my UI components for generic AI design tropes"
+  ]
+}

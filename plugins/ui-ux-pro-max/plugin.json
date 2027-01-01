@@ -1,0 +1,14 @@
+{
+  "name": "ui-ux-pro-max",
+  "displayName": "UI/UX Pro Max",
+  "version": "1.0.0",
+  "description": "Design intelligence skill suite for building professional UI/UX, design systems, branding, banners, and slides across platforms.",
+  "author": "nextlevelbuilder",
+  "homepage": "https://www.uupm.cc/",
+  "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "suggestedPrompts": [
+    "Design a complete SaaS design system with UI/UX Pro Max",
+    "Audit my landing page layout, typography, and color hierarchy",
+    "Generate brand and UI styling guidelines for my web app"
+  ]
+}

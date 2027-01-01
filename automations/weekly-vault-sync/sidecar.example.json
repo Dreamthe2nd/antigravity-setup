@@ -1,0 +1,28 @@
+{
+  "builtin": "schedule",
+  "args": [
+    "CRON_TZ=UTC 0 9 * * 0",
+    "agentapi",
+    "new-conversation",
+    "--",
+    "Run the weekly meeting notes + dual-vault Obsidian sync and low-token dynamic node-linking workflow:\n1. Delete junk files whose entire content is only `(no content)` (case-insensitive) or empty `Untitled*` stubs from both `<PRIMARY_VAULT_PATH>` and `<LINKED_VAULT_PATH>`. Never touch reserved folders or MOC hub files (`*MOC*.md`).\n2. Fetch recent meetings from the past week using the Granola MCP (`granola_granola/search_meetings`, `granola_granola/get_meetings`, and `granola_granola/get_meeting_transcript` if available). Format each new or updated meeting as clean Markdown with link, date, summary, private notes, and transcript (if available). Save into the matching topic folder in both vaults and link under its parent topic note.\n3. Sync all other new and modified files bidirectionally between `<PRIMARY_VAULT_PATH>` and `<LINKED_VAULT_PATH>` (newer mtime wins on conflicts; preserve primary vault directory structure; skip `.obsidian`, `.smart-env`, `.git`). Strip auto-generated `## Related Notes` sections when syncing back to the primary vault.\n4. Run `python \"<SIDECAR_DIR>/vault_universal_linker.py\" --export-digest` to locally index `.pdf`, image (`moondream` via Ollama), `.pptx`/`.docx`/`.xlsx`, `.canvas`, `.base`, `.txt`, and `.json` files and generate a compact 1-line-per-file catalog (`vault_digest.txt`).\n5. Read `vault_digest.txt` directly (low-token mode), identify meaningful cross-topic conceptual links across all files, write a JSON mapping `{ \"relative/path/to/note.md\": [\"Target Note\", \"file.pdf\"] }`, and apply it under `## Related Notes` via `python \"<SIDECAR_DIR>/vault_universal_linker.py\" --apply-links <json_path>`.\n6. Provide a concise summary of meetings synced, stubs cleaned, files synced, and newly created conceptual links."
+  ],
+  "restart_policy": "always",
+  "display_name": "Weekly Vault Sync & Conceptual Linker",
+  "description": "Weekly scheduled workflow that syncs meeting summaries/transcripts across Obsidian vaults and dynamically links related notes and media using local extraction + LLM reasoning.",
+  "agent_permissions": {
+    "workspace_uris": [
+      "file:///<LINKED_VAULT_PATH>",
+      "file:///<PRIMARY_VAULT_PATH>"
+    ],
+    "access_grants": [
+      "command(python)",
+      "read_file(<SIDECAR_DIR>)",
+      "write_file(<SIDECAR_DIR>)",
+      "mcp(granola_granola/list_meeting_folders)",
+      "mcp(granola_granola/search_meetings)",
+      "mcp(granola_granola/get_meetings)",
+      "mcp(granola_granola/get_meeting_transcript)"
+    ]
+  }
+}

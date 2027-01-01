@@ -1,0 +1,13 @@
+{
+  "name": "reanimate",
+  "displayName": "Reanimate",
+  "version": "1.0.0",
+  "description": "Reverse-engineer any reference UI animation frame by frame and verify that the recreated motion matches.",
+  "author": "NiazMorshed2007",
+  "repository": "https://github.com/NiazMorshed2007/reanimate",
+  "suggestedPrompts": [
+    "Reverse-engineer this UI animation video frame by frame into React/CSS",
+    "Extract timing curves and keyframe stages from a recorded interaction",
+    "Verify my recreated animation matches the reference motion"
+  ]
+}
