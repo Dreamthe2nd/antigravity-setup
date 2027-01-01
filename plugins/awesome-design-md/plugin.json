@@ -1,0 +1,9 @@
+{
+  "name": "awesome-design-md",
+  "version": "1.0.0",
+  "description": "Collection of 134 curated DESIGN.md design systems inspired by top brands (Apple, Stripe, Linear, Anthropic, Airbnb, Vercel, etc.) from VoltAgent/awesome-design-md.",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent/awesome-design-md"
+  }
+}

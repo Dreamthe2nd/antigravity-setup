@@ -1,0 +1,9 @@
+{
+  "name": "archify",
+  "version": "1.0.0",
+  "description": "Turns complex ideas, PRs, and entire codebases into interactive visual architecture diagrams (tt-a1i/archify).",
+  "author": {
+    "name": "tt-a1i",
+    "url": "https://github.com/tt-a1i/archify"
+  }
+}

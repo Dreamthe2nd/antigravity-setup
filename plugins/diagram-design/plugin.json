@@ -1,0 +1,9 @@
+{
+  "name": "diagram-design",
+  "version": "1.0.0",
+  "description": "Creates publication-grade diagrams, charts, and flowcharts across 54 visual formats (cathrynlavery/diagram-design).",
+  "author": {
+    "name": "Cathryn Lavery",
+    "url": "https://github.com/cathrynlavery/diagram-design"
+  }
+}

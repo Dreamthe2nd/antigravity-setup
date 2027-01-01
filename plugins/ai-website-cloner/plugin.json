@@ -1,0 +1,9 @@
+{
+  "name": "ai-website-cloner",
+  "version": "1.0.0",
+  "description": "Recreates a live website layout, styling, and animations from a URL into clean code (JCodesMore/ai-website-cloner-template).",
+  "author": {
+    "name": "JCodesMore",
+    "url": "https://github.com/JCodesMore/ai-website-cloner-template"
+  }
+}

@@ -1,9 +1,9 @@
-# Antigravity & AI Agent Setup — 1,003 Skills, 124 Plugins & 45 MCP Servers
+# Antigravity & AI Agent Setup — 1,043 Skills, 132 Plugins & 45 MCP Servers
 
 A complete, sanitized, portable archive and reference catalog of my entire multi-agent ecosystem across **Antigravity**, **Android Studio**, **Cursor**, **OpenInterpreter / Codex**, and **VS Code**.
 
-- **1,003 `SKILL.md` skills** — every single skill documented below with direct links and descriptions
-- **124 plugins** (34 Antigravity community/custom + 28 Antigravity official/partner Marketplace + 62 OpenInterpreter/Codex plugins)
+- **1,043 `SKILL.md` skills** — every single skill documented below with direct links and descriptions
+- **132 plugins** (42 Antigravity community/custom + 28 Antigravity official/partner Marketplace + 62 OpenInterpreter/Codex plugins)
 - **45 MCP server integrations** across global configs, Antigravity Marketplace, OpenInterpreter/Codex, and VS Code Agent Host
 - **2 custom scheduled automations**, **1 custom UI theme**, **1 CLI status-line mascot**, and **sanitized config templates**
 
@@ -17,7 +17,7 @@ A complete, sanitized, portable archive and reference catalog of my entire multi
 2. [MCP Servers — Complete Directory (45)](#mcp-servers--complete-directory-45)
 3. [Custom Themes, Hooks & Scheduled Automations](#custom-themes-hooks--scheduled-automations)
 4. [Standalone Global & Awwwards Skills (`skills/` — 15)](#standalone-global--awwwards-skills-skills--15)
-5. [Antigravity Community & Custom Plugins (`plugins/` — 34 plugins, 74 skills)](#antigravity-community--custom-plugins-plugins--34-plugins-74-skills)
+5. [Antigravity Community & Custom Plugins (`plugins/` — 42 plugins, 114 skills)](#antigravity-community--custom-plugins-plugins--42-plugins-114-skills)
 6. [Antigravity Official & Partner Marketplace Plugins (`marketplace-plugins/` — 28 plugins, 294 skills)](#antigravity-official--partner-marketplace-plugins-marketplace-plugins--28-plugins-294-skills)
 7. [Antigravity Built-in Skills (`builtin/` — 21 skills)](#antigravity-built-in-skills-builtin--21-skills)
 8. [Android Studio Skills (`android-studio/skills/` — 44 skills)](#android-studio-skills-android-studioskills--44-skills)
@@ -32,7 +32,7 @@ A complete, sanitized, portable archive and reference catalog of my entire multi
 | Directory | Ecosystem / Contents | Skills | Files |
 | --- | --- | ---: | ---: |
 | [`skills/`](skills/) | Standalone skills (Awwwards suite, motion craft, web guidelines, `anatomy`, `find-skills`, `atom-skin-creator`) | 15 | 287 |
-| [`plugins/`](plugins/) | 34 Antigravity community & custom plugins (GSAP, R3F, WebGL shaders, UI libraries, Superpowers, Ponytail, Obsidian, theme, mascot) | 74 | 2,599 |
+| [`plugins/`](plugins/) | 42 Antigravity community & custom plugins (GSAP, R3F, WebGL shaders, Design MD, Hallmark, Taste, Stitch, Jakub's Skills, Archify, Diagram Design, Frontend Slides, Scroll World, Cloner, Superpowers, Obsidian, etc.) | 114 | 4,272 |
 | [`marketplace-plugins/`](marketplace-plugins/) | 28 official & partner Antigravity Marketplace plugins (Workspace, Firebase, Science, Robotics, Design, Hosting) | 294 | 1,888 |
 | [`builtin/`](builtin/) | Antigravity built-in skills & `swarm` plugin | 21 | 56 |
 | [`android-studio/skills/`](android-studio/skills/) | Android Studio skills (Jetpack Compose, Firebase, ML Kit GenAI, CameraX, Wear OS, Security, Navigation 3) | 44 | 493 |
@@ -42,7 +42,7 @@ A complete, sanitized, portable archive and reference catalog of my entire multi
 | [`config/`](config/) | Sanitized Antigravity desktop, CLI, Atom mascot, VS Code Agent Host configs & manifests | — | 7 |
 | [`automations/`](automations/) | Generalized scheduled sidecars & local vault TF-IDF/vision linker | — | 3 |
 | [`scripts/`](scripts/) | Windows PowerShell restore script ([`install.ps1`](scripts/install.ps1)) | — | 1 |
-| **Total** | | **1,003** | **10,801+** |
+| **Total** | | **1,043** | **12,476** |
 
 ---
 
@@ -150,22 +150,28 @@ A complete, sanitized, portable archive and reference catalog of my entire multi
 
 ---
 
-## Antigravity Community & Custom Plugins (`plugins/` — 34 plugins, 74 skills)
+## Antigravity Community & Custom Plugins (`plugins/` — 42 plugins, 114 skills)
 
-All 34 community/custom plugins are included in full under [`plugins/`](plugins/).
+All 42 community/custom plugins are included in full under [`plugins/`](plugins/).
 
 | Plugin | Skills | Summary |
 | --- | ---: | --- |
+| [`ai-website-cloner`](plugins/ai-website-cloner/) | 1 | Recreates a live website layout, styling, and animations from a URL into clean code (JCodesMore/ai-website-cloner-template). |
 | [`animejs`](plugins/animejs/) | 1 | Lightweight JavaScript animation engine for CSS properties, SVG paths, DOM attributes, and JavaScript objects. |
+| [`archify`](plugins/archify/) | 2 | Turns complex ideas, PRs, and entire codebases into interactive visual architecture diagrams (tt-a1i/archify). |
 | [`atelier-observatory`](plugins/atelier-observatory/) | 0 | Warm golden-hour umber, amber gold, and misty cyan dark theme built from your golden horizon image. |
 | [`atom`](plugins/atom/) | 0 | A pixel mascot for Antigravity CLI's status line (powered by plugin lifecycle hooks) that reacts to your agent's work, moods, and per-model quota limits. |
+| [`awesome-design-md`](plugins/awesome-design-md/) | 1 | Collection of 134 curated DESIGN.md design systems inspired by top brands (Apple, Stripe, Linear, Anthropic, Airbnb, Vercel, etc.) from VoltAgent/awesome-design-md. |
 | [`barbajs`](plugins/barbajs/) | 1 | Create fluid, smooth PJAX page transitions between multi-page website routes without full browser reloads. |
 | [`cloudflare-security-audit`](plugins/cloudflare-security-audit/) | 1 | Multi-phase security audit skill by Cloudflare with independently verified, machine-readable vulnerability findings. |
 | [`curtainsjs`](plugins/curtainsjs/) | 1 | Lightweight vanilla WebGL library that turns HTML DOM elements (images, videos, canvases) into interactive textured WebGL planes. |
+| [`diagram-design`](plugins/diagram-design/) | 1 | Creates publication-grade diagrams, charts, and flowcharts across 54 visual formats (cathrynlavery/diagram-design). |
+| [`frontend-slides`](plugins/frontend-slides/) | 1 | Turns ideas into visually crafted HTML presentations with smooth animations and style presets (zarazhangrui/frontend-slides). |
 | [`gsap`](plugins/gsap/) | 8 | Official GreenSock Animation Platform (GSAP) skills covering core tweens, timelines, ScrollTrigger, React (useGSAP), frameworks, plugins, utils, and performance. |
 | [`hallmark`](plugins/hallmark/) | 1 | Anti-AI-slop design skill for crafting distinctive, editorial-quality web interfaces with intentional typography and layout. |
 | [`impeccable`](plugins/impeccable/) | 1 | The design vocabulary for your coding agent: steer with polish and bolder, review with critique and audit, and catch AI slop before it ships. |
 | [`instagram-motion-reels`](plugins/instagram-motion-reels/) | 3 | Actionable UI animation rules, web logo-reveal choreography, and React developer portfolio intro patterns distilled from curated Instagram motion design reels. |
+| [`jakubkrehel-skills`](plugins/jakubkrehel-skills/) | 17 | 17 UI craft & interface engineering skills covering spacing, shadows, typography, colors, motion, accessibility, layout, state machines, and interface audits (jakubkrehel/skills). |
 | [`kokonutui`](plugins/kokonutui/) | 1 | 100+ open-source React components for AI chat and agents built with Tailwind CSS, Motion, and shadcn/ui. |
 | [`lenis`](plugins/lenis/) | 1 | Smooth scrolling library by Darkroom Engineering that preserves native scrollbars, accessibility, and syncs cleanly with GSAP ScrollTrigger and WebGL. |
 | [`liquid-glass-js`](plugins/liquid-glass-js/) | 1 | Apple-inspired WebGL Liquid Glass UI effects library with real-time refraction, blur, and masking. |
@@ -180,9 +186,11 @@ All 34 community/custom plugins are included in full under [`plugins/`](plugins/
 | [`react-bits`](plugins/react-bits/) | 1 | Animated, interactive React & Next.js components installed via the @react-bits shadcn registry (SplitText, text animations, backgrounds, and micro-interactions). |
 | [`react-three-fiber`](plugins/react-three-fiber/) | 1 | React renderer for Three.js for building declarative, interactive 3D WebGL/WebGPU scenes in React and Next.js. |
 | [`reanimate`](plugins/reanimate/) | 1 | Reverse-engineer any reference UI animation frame by frame and verify that the recreated motion matches. |
+| [`scroll-world`](plugins/scroll-world/) | 1 | Turns ordinary landing pages into cinematic 3D scroll-driven worlds (oso95/scroll-world). |
 | [`shadcn-ui`](plugins/shadcn-ui/) | 2 | Official shadcn/ui skills for managing composable, accessible React components, registries, and migrating Radix primitives to Base UI. |
 | [`shadergradient`](plugins/shadergradient/) | 1 | Create animated, interactive 3D WebGL shader gradients in React, Next.js, Framer, and Figma. |
 | [`skiper-ui`](plugins/skiper-ui/) | 1 | Uncommon animated UI components for shadcn/ui built with Next.js, Tailwind CSS, and Motion via the @skiper-ui registry. |
+| [`stitch-skills`](plugins/stitch-skills/) | 16 | Official Google Labs Stitch skills for designing interfaces, managing DESIGN.md systems, and converting Stitch designs into React, React Native, shadcn/ui, and Remotion code (google-labs-code/stitc... |
 | [`superpowers`](plugins/superpowers/) | 15 | Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques |
 | [`taste-skill`](plugins/taste-skill/) | 1 | Agent skills that give coding agents visual taste: art direction, reference images, and browser verification instead of generic AI pages. |
 | [`threeui`](plugins/threeui/) | 1 | Open-source ThreeUI Community catalog of interactive Three.js / WebGL UI components with live controls and variants. |
@@ -195,10 +203,16 @@ All 34 community/custom plugins are included in full under [`plugins/`](plugins/
 
 | Plugin | Skill | Description |
 | --- | --- | --- |
+| `ai-website-cloner` | [`clone-website`](plugins/ai-website-cloner/skills/clone-website/SKILL.md) | Rebuild existing web pages as working local code, matching their real content, assets, responsive layout, and interactions. Use for website cloning, replication, or reverse engineering, including Framer sites and animated pages. |
 | `animejs` | [`animejs`](plugins/animejs/skills/animejs/SKILL.md) | Build lightweight web animations, timelines, staggers, spring physics, and SVG morph/line-draw effects with Anime.js (juliangarnier/anime). |
+| `archify` | [`archify-pr`](plugins/archify/skills/archify-pr/SKILL.md) | Explain git branch changes, diffs, GitHub pull requests and GitLab merge requests with architecture, workflow, sequence, ERD or lifecycle diagrams. Offer optional diagrams for material architecture, flow, schema or async-state changes. |
+| `archify` | [`archify`](plugins/archify/skills/archify/SKILL.md) | Use when visualizing requirements, Mermaid or code as architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline or waterfall diagrams. |
+| `awesome-design-md` | [`awesome-design-md`](plugins/awesome-design-md/skills/awesome-design-md/SKILL.md) | Apply authentic DESIGN.md design systems inspired by 134 top real-world brands (Apple, Stripe, Linear, Anthropic, Vercel, Airbnb, Figma, Notion, and more) when building websites, UI components, or styling tokens. |
 | `barbajs` | [`barbajs`](plugins/barbajs/skills/barbajs/SKILL.md) | Implement fluid PJAX page transitions for multi-page HTML/static websites using Barba.js (barbajs/barba) with GSAP or Anime.js hooks. |
 | `cloudflare-security-audit` | [`security-audit`](plugins/cloudflare-security-audit/skills/cloudflare-security-audit/SKILL.md) | Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. |
 | `curtainsjs` | [`curtainsjs`](plugins/curtainsjs/skills/curtainsjs/SKILL.md) | Turn HTML DOM images and videos into interactive WebGL textured planes with custom GLSL shaders using curtains.js (martinlaxenaire/curtainsjs). |
+| `diagram-design` | [`diagram-design`](plugins/diagram-design/skills/diagram-design/SKILL.md) | Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (radial lollipop), loop/flywheel, nested, tree, org... |
+| `frontend-slides` | [`frontend-slides`](plugins/frontend-slides/skills/frontend-slides/SKILL.md) | Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. |
 | `gsap` | [`gsap-core`](plugins/gsap/skills/gsap-core/SKILL.md) | Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion). |
 | `gsap` | [`gsap-frameworks`](plugins/gsap/skills/gsap-frameworks/SKILL.md) | Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount. |
 | `gsap` | [`gsap-performance`](plugins/gsap/skills/gsap-performance/SKILL.md) | Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reducing jank, or when the user asks about animation performance, FPS, or smooth 60fps. |
@@ -212,6 +226,23 @@ All 34 community/custom plugins are included in full under [`plugins/`](plugins/
 | `instagram-motion-reels` | [`expensive-ui-motion`](plugins/instagram-motion-reels/skills/expensive-ui-motion/SKILL.md) | Apply all 19 UI animation rules that make apps feel expensive (from @samro_ai's reel): Doherty threshold, NNG timing, frequency rule, Disney principles adapted for UI, and UX psychology laws. |
 | `instagram-motion-reels` | [`logo-reveal-motion`](plugins/instagram-motion-reels/skills/logo-reveal-motion/SKILL.md) | Translate motion-design logo reveal techniques (inspired by @francois_dvr's After Effects reel) into web-native SVG, CSS, GSAP, or Motion animations: stroke draw-on, geometric mask wipes, shape-to-mark morphs, and optical lockups. |
 | `instagram-motion-reels` | [`portfolio-intro-motion`](plugins/instagram-motion-reels/skills/portfolio-intro-motion/SKILL.md) | Build a choreographed React developer portfolio intro animation (preloader, masked typography reveal, curtain wipe, and overlapping hero handoff) inspired by @_code_and_chill_'s Instagram reel. |
+| `jakubkrehel-skills` | [`afk`](plugins/jakubkrehel-skills/skills/afk/SKILL.md) | Works through a project while you're away, finding improvements and new ideas, building the best of them on a local branch and leaving a report for when you're back. |
+| `jakubkrehel-skills` | [`better-accessibility`](plugins/jakubkrehel-skills/skills/better-accessibility/SKILL.md) | Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2. |
+| `jakubkrehel-skills` | [`better-colors`](plugins/jakubkrehel-skills/skills/better-colors/SKILL.md) | Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast. |
+| `jakubkrehel-skills` | [`better-interface`](plugins/jakubkrehel-skills/skills/better-interface/SKILL.md) | Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color, UI polish and motion, and returns one ranked report. |
+| `jakubkrehel-skills` | [`better-layout`](plugins/jakubkrehel-skills/skills/better-layout/SKILL.md) | Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored. |
+| `jakubkrehel-skills` | [`better-motion`](plugins/jakubkrehel-skills/skills/better-motion/SKILL.md) | Decides what should animate and builds it, with exact values for duration, easing, scale and distance and recipes for enters, exits, icon swaps, shared layout animation and drag. |
+| `jakubkrehel-skills` | [`better-typography`](plugins/jakubkrehel-skills/skills/better-typography/SKILL.md) | Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation. |
+| `jakubkrehel-skills` | [`better-ui`](plugins/jakubkrehel-skills/skills/better-ui/SKILL.md) | Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states. |
+| `jakubkrehel-skills` | [`better-writing`](plugins/jakubkrehel-skills/skills/better-writing/SKILL.md) | Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next. |
+| `jakubkrehel-skills` | [`break`](plugins/jakubkrehel-skills/skills/break/SKILL.md) | Renders a component you choose under every scenario that can reach it on a temporary page and stress tests it. |
+| `jakubkrehel-skills` | [`build-design`](plugins/jakubkrehel-skills/skills/build-design/SKILL.md) | Builds UI from a Figma file or a design image so it matches the design, using the project's existing tokens and components. |
+| `jakubkrehel-skills` | [`explain-interface`](plugins/jakubkrehel-skills/skills/explain-interface/SKILL.md) | Explains how a website, a visual effect or an animation was built, from a live URL or a screenshot. |
+| `jakubkrehel-skills` | [`interface-review`](plugins/jakubkrehel-skills/skills/interface-review/SKILL.md) | Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color, UI and motion. |
+| `jakubkrehel-skills` | [`state-machine`](plugins/jakubkrehel-skills/skills/state-machine/SKILL.md) | Renders every state of a component you choose on a throwaway page, with mock data and a switcher, so you can work on each state. |
+| `jakubkrehel-skills` | [`upskill`](plugins/jakubkrehel-skills/skills/upskill/SKILL.md) | Studies a project and your past agent sessions on it, proposes the skills, hooks and automations that would have saved you the most time, then builds the ones you pick. |
+| `jakubkrehel-skills` | [`variant`](plugins/jakubkrehel-skills/skills/variant/SKILL.md) | Builds variants of a component for you to compare and refine. Once you choose one, it removes the picker and the other variants. |
+| `jakubkrehel-skills` | [`viewport-audit`](plugins/jakubkrehel-skills/skills/viewport-audit/SKILL.md) | Audits your app at every width from phone to desktop, fixes what breaks or looks awkward and saves annotated before and after screenshots to your desktop. |
 | `kokonutui` | [`install-kokonutui-component`](plugins/kokonutui/skills/kokonutui-install-component/SKILL.md) | Find and install a KokonutUI React component into a project using the shadcn CLI, and read its source and documentation. |
 | `lenis` | [`lenis`](plugins/lenis/skills/lenis/SKILL.md) | Implement accessible, native-scrollbar smooth scrolling and sync it with GSAP ScrollTrigger, React, or WebGL using Lenis (darkroomengineering/lenis). |
 | `liquid-glass-js` | [`liquid-glass-js`](plugins/liquid-glass-js/skills/liquid-glass-js/SKILL.md) | Implement Apple-inspired Liquid Glass UI components with real-time WebGL refraction, chromatic dispersion, blur, and masking using dashersw/liquid-glass-js. |
@@ -237,10 +268,27 @@ All 34 community/custom plugins are included in full under [`plugins/`](plugins/
 | `react-bits` | [`react-bits`](plugins/react-bits/skills/react-bits/SKILL.md) | Install, configure, and customize animated React & Next.js components from React Bits (reactbits.dev) via the @react-bits shadcn CLI registry, including SplitText and text/background/UI effects. |
 | `react-three-fiber` | [`react-three-fiber`](plugins/react-three-fiber/skills/react-three-fiber/SKILL.md) | Build declarative 3D WebGL scenes in React and Next.js using React Three Fiber (@react-three/fiber), Three.js, and the Poimandres ecosystem (@react-three/drei). |
 | `reanimate` | [`reanimate`](plugins/reanimate/skills/reanimate/SKILL.md) | Clone a section, widget, page or animation from any reference (a live website URL, a screen recording, an mp4/mov/webm, a gif, a Lottie file, a prototype export) frame by frame into the user's own codebase, then record the clone and verify it... |
+| `scroll-world` | [`scroll-world`](plugins/scroll-world/skills/scroll-world/SKILL.md) | Build an immersive scroll-scrubbed "fly through the world" landing page for any industry or brand using Higgsfield. |
 | `shadcn-ui` | [`migrate-radix-to-base`](plugins/shadcn-ui/skills/migrate-radix-to-base/SKILL.md) | Migrates React projects and components from Radix UI to Base UI. Use when asked to migrate from radix, move to base-ui, convert radix primitives, or switch a shadcn project's base library. |
 | `shadcn-ui` | [`shadcn`](plugins/shadcn-ui/skills/shadcn/SKILL.md) | Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces. Provides project context, component docs, and usage examples. |
 | `shadergradient` | [`shadergradient`](plugins/shadergradient/skills/shadergradient/SKILL.md) | Add and customize animated 3D WebGL shader gradients in React and Next.js using ShaderGradient (ruucm/shadergradient). |
 | `skiper-ui` | [`skiper-ui`](plugins/skiper-ui/skills/skiper-ui/SKILL.md) | Install and customize uncommon animated shadcn/ui components from Skiper UI (skiper-ui.com) using the @skiper-ui shadcn CLI registry, Tailwind CSS, and Motion. |
+| `stitch-skills` | [`stitch::code-to-design`](plugins/stitch-skills/skills/code-to-design/SKILL.md) | Convert frontend code (Vite, React, Angular, Vue, etc.) to a Stitch Design by chaining static HTML extraction, design system extraction, and file upload. |
+| `stitch-skills` | [`design-md`](plugins/stitch-skills/skills/design-md/SKILL.md) | Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files |
+| `stitch-skills` | [`enhance-prompt`](plugins/stitch-skills/skills/enhance-prompt/SKILL.md) | Transforms vague UI ideas into polished, Stitch-optimized prompts. Enhances specificity, adds UI/UX keywords, injects design system context, and structures output for better generation results. |
+| `stitch-skills` | [`stitch::extract-design-md`](plugins/stitch-skills/skills/extract-design-md/SKILL.md) | Extract a comprehensive design system (DESIGN.md) directly from frontend source code — React, Vue, Svelte, Angular, plain HTML/CSS, or any web framework. |
+| `stitch-skills` | [`stitch::extract-static-html`](plugins/stitch-skills/skills/extract-static-html/SKILL.md) | Extract self-contained static HTML from a built web application or React components by inlining CSS and images. |
+| `stitch-skills` | [`stitch::generate-design`](plugins/stitch-skills/skills/generate-design/SKILL.md) | Generate new screens from text prompts or images, edit existing screens with prompts and design system tokens, and generate design variants using Stitch MCP. |
+| `stitch-skills` | [`stitch::manage-design-system`](plugins/stitch-skills/skills/manage-design-system/SKILL.md) | Manage design systems in Stitch using MCP tools. Includes retrieval of assets, creating/updating design systems in Stitch, and applying them to screens. |
+| `stitch-skills` | [`stitch::react-components`](plugins/stitch-skills/skills/react-components/SKILL.md) | Converts Stitch designs into modular Vite and React components, or syncs/updates existing React components to align with the latest Stitch designs, using system-level networking and AST-based validation. |
+| `stitch-skills` | [`stitch::react-native`](plugins/stitch-skills/skills/react-native/SKILL.md) | Convert Stitch HTML designs to React Native components, or syncs/updates existing native components to align with the latest Stitch designs, using StyleSheet. |
+| `stitch-skills` | [`react-vite-dashboard`](plugins/stitch-skills/skills/react-vite-dashboard/SKILL.md) | Convert Stitch designs into production React + Vite dashboards with TanStack Query, accessible tokens from DESIGN.md, and Web3-ready patterns (ethers/viem). |
+| `stitch-skills` | [`remotion`](plugins/stitch-skills/skills/remotion/SKILL.md) | Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays |
+| `stitch-skills` | [`shadcn-ui`](plugins/stitch-skills/skills/shadcn-ui/SKILL.md) | Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, and best practices. |
+| `stitch-skills` | [`site-md`](plugins/stitch-skills/skills/site-md/SKILL.md) | Analyze a project description or site requirements and synthesize a project constitution into SITE.md for the Stitch Build Loop |
+| `stitch-skills` | [`stitch-loop`](plugins/stitch-skills/skills/stitch-loop/SKILL.md) | Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern |
+| `stitch-skills` | [`taste-design`](plugins/stitch-skills/skills/taste-design/SKILL.md) | Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards — strict typography, calibrated color, asymmetric layouts, perpetual micro-motion, and hardware-accelerated... |
+| `stitch-skills` | [`stitch::upload-to-stitch`](plugins/stitch-skills/skills/upload-to-stitch/SKILL.md) | Upload local assets (images, mockups, extracted HTML, design markdown) to a Stitch project. ALWAYS use this skill when you need to upload visual assets, HTML pages, or design docs to Stitch, particularly when direct MCP tool calls fail or... |
 | `superpowers` | [`brainstorming`](plugins/superpowers/skills/brainstorming/SKILL.md) | You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation). |
 | `superpowers` | [`diagnosing-superpowers`](plugins/superpowers/skills/diagnosing-superpowers/SKILL.md) | Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, "it took too long", "why is it so expensive", "what is it doing" — or wants to... |
 | `superpowers` | [`dispatching-parallel-agents`](plugins/superpowers/skills/dispatching-parallel-agents/SKILL.md) | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies |

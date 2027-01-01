@@ -1,0 +1,9 @@
+{
+  "name": "stitch-skills",
+  "version": "1.0.0",
+  "description": "Official Google Labs Stitch skills for designing interfaces, managing DESIGN.md systems, and converting Stitch designs into React, React Native, shadcn/ui, and Remotion code (google-labs-code/stitch-skills).",
+  "author": {
+    "name": "Google Labs",
+    "url": "https://github.com/google-labs-code/stitch-skills"
+  }
+}
