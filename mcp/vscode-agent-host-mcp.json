@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "_comment": "Reference MCP config from VS Code agent-host computer-use-plugin (binary omitted).",
+  "mcpServers": {
+    "computer-use": {
+      "args": [],
+      "command": "./computer-use-mcp.exe",
+      "cwd": "${PLUGIN_ROOT}",
+      "type": "stdio"
+    }
+  }
+}

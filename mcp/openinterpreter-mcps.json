@@ -1,0 +1,397 @@
+{
+  "_comment": "Aggregated MCP server configs from openinterpreter/plugins/*/.mcp.json",
+  "plugins": {
+    "airtable": {
+      "mcpServers": {
+        "airtable": {
+          "type": "http",
+          "url": "https://mcp.airtable.com/mcp",
+          "oauth": {
+            "client_id": "<AIRTABLE_PUBLIC_CLIENT_ID>"
+          }
+        }
+      }
+    },
+    "atlassian-rovo": {
+      "mcpServers": {
+        "atlassian-rovo": {
+          "type": "http",
+          "url": "https://mcp.atlassian.com/v1/mcp/authv2"
+        }
+      }
+    },
+    "build-ios-apps": {
+      "mcpServers": {
+        "xcodebuildmcp": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "xcodebuildmcp@latest",
+            "mcp"
+          ],
+          "env": {
+            "XCODEBUILDMCP_ENABLED_WORKFLOWS": "simulator,ui-automation,debugging,logging"
+          }
+        }
+      }
+    },
+    "canva": {
+      "mcpServers": {
+        "canva": {
+          "type": "http",
+          "url": "https://mcp.canva.com/mcp"
+        }
+      }
+    },
+    "clickup": {
+      "mcpServers": {
+        "clickup": {
+          "type": "http",
+          "url": "https://mcp.clickup.com/mcp"
+        }
+      }
+    },
+    "cloudflare": {
+      "mcpServers": {
+        "cloudflare-api": {
+          "type": "http",
+          "url": "https://mcp.cloudflare.com/mcp",
+          "note": "Official Cloudflare API MCP server. Uses OAuth on first connection, with optional bearer-token auth for automation. Provides token-efficient access to the Cloudflare API via search() and execute()."
+        }
+      }
+    },
+    "codex-security": {
+      "mcpServers": {
+        "codex-security": {
+          "command": "./scripts/launch_codex_security_mcp",
+          "args": [
+            "--stdio"
+          ],
+          "cwd": ".",
+          "env_vars": [
+            "CODEX_HOME",
+            "CODEX_SQLITE_HOME",
+            "CODEX_API_KEY",
+            "CODEX_SAFETY_IDENTIFIER",
+            "CODEX_BROWSER_USE_NODE_PATH",
+            "CODEX_CLI_PATH",
+            "CODEX_ELECTRON_RESOURCES_PATH",
+            "CODEX_MANAGED_PACKAGE_ROOT",
+            "CODEX_MCP_NODE_PATH",
+            "OPENAI_API_KEY",
+            "OPENROUTER_API_KEY",
+            "FIREWORKS_API_KEY",
+            "AWS_BEARER_TOKEN_BEDROCK",
+            "AWS_ACCESS_KEY_ID",
+            "AWS_SECRET_ACCESS_KEY",
+            "AWS_SESSION_TOKEN",
+            "AWS_PROFILE",
+            "AWS_REGION",
+            "AWS_DEFAULT_REGION",
+            "AWS_CONFIG_FILE",
+            "AWS_SHARED_CREDENTIALS_FILE",
+            "AWS_ROLE_ARN",
+            "AWS_ROLE_SESSION_NAME",
+            "AWS_WEB_IDENTITY_TOKEN_FILE",
+            "AWS_CONTAINER_CREDENTIALS_RELATIVE_URI",
+            "AWS_CONTAINER_CREDENTIALS_FULL_URI",
+            "AWS_CONTAINER_AUTHORIZATION_TOKEN",
+            "AWS_CONTAINER_AUTHORIZATION_TOKEN_FILE",
+            "PYTHON",
+            "PYTHONUTF8",
+            "CODEX_SECURITY_KNOWLEDGE_BASE",
+            "CODEX_SECURITY_DEEP_SCAN_CONFIG_PATH",
+            "CODEX_SECURITY_SCAN_ROOT",
+            "CODEX_SECURITY_STATE_DIR",
+            "CODEX_SECURITY_SURFACE",
+            "HTTP_PROXY",
+            "HTTPS_PROXY",
+            "ALL_PROXY",
+            "NO_PROXY",
+            "SSL_CERT_FILE",
+            "REQUESTS_CA_BUNDLE",
+            "NODE_EXTRA_CA_CERTS",
+            "XDG_CACHE_HOME"
+          ],
+          "startup_timeout_sec": 120,
+          "tool_timeout_sec": 349200
+        }
+      }
+    },
+    "consensus": {
+      "mcpServers": {
+        "consensus": {
+          "type": "http",
+          "url": "https://mcp.consensus.app/mcp"
+        }
+      }
+    },
+    "creative-production": {
+      "mcpServers": {
+        "creative_production_mcp": {
+          "args": [
+            "./mcp/server.bundle.mjs"
+          ],
+          "command": "node",
+          "cwd": "."
+        }
+      }
+    },
+    "data-analytics": {
+      "mcpServers": {
+        "dataAnalyticsWidgets": {
+          "title": "Data Analytics",
+          "description": "Render Data Analytics charts, tables, dashboards, and report artifacts.",
+          "icons": [
+            {
+              "src": "./assets/datascience-small.svg",
+              "mimeType": "image/svg+xml",
+              "sizes": [
+                "24x24"
+              ]
+            },
+            {
+              "src": "./assets/datascience.png",
+              "mimeType": "image/png",
+              "sizes": [
+                "360x360"
+              ]
+            }
+          ],
+          "cwd": ".",
+          "command": "node",
+          "args": [
+            "./mcp/server.cjs",
+            "--stdio"
+          ]
+        }
+      }
+    },
+    "datadog": {
+      "mcpServers": {
+        "datadog": {
+          "type": "http",
+          "url": "https://mcp.datadoghq.com/v1/mcp"
+        }
+      }
+    },
+    "dropbox": {
+      "mcpServers": {
+        "dropbox": {
+          "type": "http",
+          "url": "https://mcp.dropbox.com/mcp"
+        }
+      }
+    },
+    "figma": {
+      "mcpServers": {
+        "figma": {
+          "type": "http",
+          "url": "https://mcp.figma.com/mcp",
+          "oauth_resource": "https://mcp.figma.com/mcp"
+        }
+      }
+    },
+    "github": {
+      "mcpServers": {
+        "github": {
+          "type": "http",
+          "url": "https://api.githubcopilot.com/mcp/",
+          "bearer_token_env_var": "GITHUB_PAT_TOKEN"
+        }
+      }
+    },
+    "gmail": {
+      "mcpServers": {
+        "gmail": {
+          "type": "http",
+          "url": "https://gmailmcp.googleapis.com/mcp/v1",
+          "scopes": [
+            "https://mail.google.com/",
+            "https://www.googleapis.com/auth/gmail.modify",
+            "https://www.googleapis.com/auth/gmail.compose",
+            "https://www.googleapis.com/auth/gmail.readonly",
+            "https://www.googleapis.com/auth/gmail.metadata"
+          ],
+          "oauth": {
+            "callback_port": 12798,
+            "client_id": "<GMAIL_PUBLIC_CLIENT_ID>",
+            "client_secret": "<GMAIL_CLIENT_SECRET>"
+          }
+        }
+      }
+    },
+    "google-calendar": {
+      "mcpServers": {
+        "google-calendar": {
+          "type": "http",
+          "url": "https://calendarmcp.googleapis.com/mcp/v1",
+          "scopes": [
+            "https://www.googleapis.com/auth/calendar",
+            "https://www.googleapis.com/auth/calendar.acls",
+            "https://www.googleapis.com/auth/calendar.calendarlist",
+            "https://www.googleapis.com/auth/calendar.calendarlist.readonly",
+            "https://www.googleapis.com/auth/calendar.calendars",
+            "https://www.googleapis.com/auth/calendar.calendars.readonly",
+            "https://www.googleapis.com/auth/calendar.events",
+            "https://www.googleapis.com/auth/calendar.events.freebusy",
+            "https://www.googleapis.com/auth/calendar.events.readonly",
+            "https://www.googleapis.com/auth/calendar.freebusy",
+            "https://www.googleapis.com/auth/calendar.readonly",
+            "https://www.googleapis.com/auth/calendar.settings.readonly"
+          ],
+          "oauth": {
+            "callback_port": 12798,
+            "client_id": "<GOOGLE_CALENDAR_PUBLIC_CLIENT_ID>",
+            "client_secret": "<GOOGLE_CALENDAR_CLIENT_SECRET>"
+          }
+        }
+      }
+    },
+    "google-drive": {
+      "mcpServers": {
+        "google-drive": {
+          "type": "http",
+          "url": "https://drivemcp.googleapis.com/mcp/v1",
+          "scopes": [
+            "https://www.googleapis.com/auth/drive",
+            "https://www.googleapis.com/auth/drive.readonly",
+            "https://www.googleapis.com/auth/drive.file"
+          ],
+          "oauth": {
+            "callback_port": 12798,
+            "client_id": "<GOOGLE_DRIVE_PUBLIC_CLIENT_ID>",
+            "client_secret": "<GOOGLE_DRIVE_CLIENT_SECRET>"
+          }
+        }
+      }
+    },
+    "granola": {
+      "mcpServers": {
+        "granola": {
+          "type": "http",
+          "url": "https://mcp.granola.ai/mcp"
+        }
+      }
+    },
+    "higgsfield": {
+      "mcpServers": {
+        "higgsfield": {
+          "type": "http",
+          "url": "https://mcp.higgsfield.ai/mcp"
+        }
+      }
+    },
+    "linear": {
+      "mcpServers": {
+        "linear": {
+          "type": "http",
+          "url": "https://mcp.linear.app/mcp",
+          "oauth_resource": "https://mcp.linear.app/mcp"
+        }
+      }
+    },
+    "monday-com": {
+      "mcpServers": {
+        "monday-com": {
+          "type": "http",
+          "url": "https://mcp.monday.com/mcp"
+        }
+      }
+    },
+    "notion": {
+      "mcpServers": {
+        "notion": {
+          "type": "http",
+          "url": "https://mcp.notion.com/mcp",
+          "oauth_resource": "https://mcp.notion.com"
+        }
+      }
+    },
+    "openai-developers": {
+      "mcpServers": {
+        "openai-api-key-local-confirmation": {
+          "cwd": ".",
+          "command": "node",
+          "args": [
+            "./mcp/server.mjs"
+          ]
+        }
+      }
+    },
+    "posthog": {
+      "mcpServers": {
+        "posthog": {
+          "type": "http",
+          "url": "https://mcp.posthog.com/mcp"
+        }
+      }
+    },
+    "sentry": {
+      "mcpServers": {
+        "sentry": {
+          "type": "http",
+          "url": "https://mcp.sentry.dev/mcp"
+        }
+      }
+    },
+    "shopify": {
+      "mcpServers": {
+        "shopify": {
+          "type": "http",
+          "url": "https://setup.shopify.com/mcp",
+          "oauth": {
+            "client_id": "<SHOPIFY_PUBLIC_CLIENT_ID>"
+          },
+          "oauth_resource": "https://setup.shopify.com/mcp"
+        }
+      }
+    },
+    "slack": {
+      "mcpServers": {
+        "slack": {
+          "type": "http",
+          "url": "https://mcp.slack.com/mcp",
+          "oauth": {
+            "client_id": "11843774967.11905492103734"
+          }
+        }
+      }
+    },
+    "stripe": {
+      "mcpServers": {
+        "stripe": {
+          "type": "http",
+          "url": "https://mcp.stripe.com"
+        }
+      }
+    },
+    "supabase": {
+      "mcpServers": {
+        "supabase": {
+          "type": "http",
+          "url": "https://mcp.supabase.com/mcp"
+        }
+      }
+    },
+    "vercel": {
+      "mcpServers": {
+        "vercel": {
+          "type": "http",
+          "url": "https://mcp.vercel.com"
+        }
+      }
+    },
+    "zoom": {
+      "mcpServers": {
+        "zoom": {
+          "type": "http",
+          "url": "https://mcp.zoom.us/mcp/meeting/streamable",
+          "oauth": {
+            "client_id": "<ZOOM_PUBLIC_CLIENT_ID>"
+          }
+        }
+      }
+    }
+  }
+}

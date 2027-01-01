@@ -1,0 +1,8 @@
+{
+  "allowNonWorkspaceAccess": true,
+  "colorScheme": "tokyo night",
+  "model": "Gemini 4 Hydrogen (Medium)",
+  "trustedWorkspaces": [
+    "<YOUR_WORKSPACE_PATH>"
+  ]
+}

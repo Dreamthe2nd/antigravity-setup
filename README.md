@@ -1,47 +1,42 @@
-# Antigravity Setup — Skills, Plugins, MCP Servers & Automations
+# Antigravity & AI Agent Setup — 990 Skills, 124 Plugins & 45 MCP Servers
 
-A sanitized, portable backup and reference catalog of an **Antigravity** agent configuration: **34 community/custom plugins**, **28 official/partner Marketplace plugins**, **2 standalone skills**, **13 MCP server integrations**, **custom scheduled automations**, and **theme/settings templates**.
+A complete, sanitized, portable archive and reference catalog of my entire multi-agent ecosystem across **Antigravity**, **Android Studio**, **Cursor**, **OpenInterpreter / Codex**, and **VS Code**:
 
-> **Privacy note:** All API keys, OAuth tokens, local usernames, absolute paths, hostnames, email addresses, and personal vault caches have been stripped or replaced with placeholders (`*.example.json`).
+- **990 `SKILL.md` skills** across every tool and plugin suite
+- **124 plugins** (34 Antigravity community/custom + 28 Antigravity official/partner Marketplace + 62 OpenInterpreter/Codex plugins)
+- **45 MCP server integrations** (2 global Antigravity MCPs + 11 Antigravity Marketplace plugin MCPs + 31 OpenInterpreter/Codex plugin MCPs + 1 VS Code Agent Host MCP)
+- **2 custom scheduled automations** & **sanitized settings/theme templates**
 
----
-
-## Repository Structure
-
-```text
-antigravity-setup/
-├── plugins/                     # 34 community & custom Antigravity plugins (full source)
-├── skills/                      # 2 standalone global skills (anatomy, find-skills)
-├── mcp/
-│   ├── mcp_config.example.json  # Global MCP server template (Stitch, Awwwards)
-│   └── marketplace-mcps.json    # Reference list of 11 Marketplace plugin MCP servers
-├── config/
-│   ├── marketplace-plugins.json # Manifest of all 28 official/partner Marketplace plugins
-│   ├── config.example.json      # Sanitized user settings & dark theme preset
-│   ├── import_manifest.json     # Imported skill bundles
-│   └── skill-lock.json          # Upstream GitHub sources for standalone skills
-├── automations/
-│   ├── summarize-and-document/  # Scheduled chat & project documentation sidecar template
-│   └── weekly-vault-sync/       # Dual-vault sync + local PDF/image/Office TF-IDF linker
-└── scripts/
-    └── install.ps1              # Windows PowerShell restore script
-```
+> **Privacy note:** All API keys, OAuth tokens, local usernames, absolute user paths, hostnames, email addresses, machine UUIDs, compiled binaries, and personal vault caches have been stripped or replaced with placeholders (`*.example.json`).
 
 ---
 
-## MCP Servers
+## Inventory at a Glance
 
-### Global MCP Servers (`mcp/mcp_config.example.json`)
+| Directory | Contents | Skills (`SKILL.md`) | Files |
+| --- | --- | ---: | ---: |
+| `plugins/` | 34 Antigravity community & custom plugins (motion, 3D, UI, engineering, Obsidian, theme, mascot) | 74 | 2,599 |
+| `marketplace-plugins/` | 28 official & partner Antigravity Marketplace plugins (Workspace, Firebase, Science, Robotics, Design) | 294 | 1,888 |
+| `builtin/` | Antigravity built-in skills & `swarm` plugin | 21 | 56 |
+| `skills/` | Standalone global skills (`anatomy`, `find-skills`) | 2 | 174 |
+| `android-studio/skills/` | Android Studio skills (Jetpack Compose, Firebase, ML Kit GenAI, CameraX, Wear OS, Security) | 44 | 493 |
+| `cursor/skills/` | Cursor agent skills (`create-skill`, `create-hook`, `create-rule`, `split-to-prs`, etc.) | 13 | 24 |
+| `openinterpreter/` | 7 Codex/OpenInterpreter system skills + 62 plugins (with 31 `.mcp.json` configs) | 542 | 5,439 |
+| `mcp/` | Sanitized global MCP template + aggregated MCP indexes across all ecosystems | — | 4 |
+| `config/` | Sanitized Antigravity desktop, Antigravity CLI, VS Code Agent Host configs & manifests | — | 6 |
+| `automations/` | Generalized scheduled sidecar templates & local vault TF-IDF/vision linker | — | 3 |
+| `scripts/` | Windows PowerShell restore script (`install.ps1`) | — | 1 |
+| **Total** | | **990** | **10,687+** |
 
-| Server | Transport | Setup |
-| --- | --- | --- |
-| **Stitch** | Remote (`https://stitch.googleapis.com/mcp`) | Set `X-Goog-Api-Key` to your Stitch API key |
-| **Awwwards** | Stdio (`npx -y awwwards-mcp`) | Runs via `npx` (requires Node.js LTS) |
+---
 
-### Plugin-Bundled MCP Servers (`mcp/marketplace-mcps.json`)
+## MCP Servers (45 Integrations)
 
-Installed automatically when their corresponding Marketplace plugin is enabled:
+### 1. Global Antigravity MCPs (`mcp/mcp_config.example.json`)
+- **Stitch** (`https://stitch.googleapis.com/mcp`) — set `X-Goog-Api-Key` to your Stitch API key
+- **Awwwards** (`npx -y awwwards-mcp`) — runs via `npx`
 
+### 2. Antigravity Marketplace Plugin MCPs (`mcp/marketplace-mcps.json` — 11 plugins)
 - **Canva** (`https://mcp.canva.com/mcp`)
 - **Figma** (`https://mcp.figma.com/mcp`)
 - **Gemini API Docs** (`https://gemini-api-docs-mcp.dev`)
@@ -54,101 +49,68 @@ Installed automatically when their corresponding Marketplace plugin is enabled:
 - **VirusTotal** (`https://ai.virustotal.com/mcp`)
 - **Wispr Flow** (`https://api.wisprflow.ai/connect/mcp`)
 
+### 3. OpenInterpreter / Codex Plugin MCPs (`mcp/openinterpreter-mcps.json` — 31 plugins)
+`airtable`, `atlassian-rovo`, `build-ios-apps` (`xcodebuildmcp`), `canva`, `clickup`, `cloudflare`, `codex-security`, `consensus`, `creative-production`, `data-analytics`, `datadog`, `dropbox`, `figma`, `github`, `gmail`, `google-calendar`, `google-drive`, `granola`, `higgsfield`, `linear`, `monday-com`, `notion`, `openai-developers`, `posthog`, `sentry`, `shopify`, `slack`, `stripe`, `supabase`, `vercel`, `zoom`.
+
+### 4. VS Code Agent Host (`mcp/vscode-agent-host-mcp.json`)
+- **Computer Use** (`computer-use` stdio MCP reference; compiled binary omitted).
+
 ---
 
-## Community & Custom Plugins (`plugins/` — 34 included)
+## Antigravity Community & Custom Plugins (`plugins/` — 34 plugins, 74 skills)
 
 ### Motion, 3D & WebGL Shaders
-| Plugin | Skills / Components | Description |
-| --- | --- | --- |
-| `animejs` | `animejs` | Lightweight JS animation engine for CSS, SVG, and DOM |
-| `barbajs` | `barbajs` | Fluid PJAX page transitions for multi-page sites |
-| `curtainsjs` | `curtainsjs` | Interactive WebGL textured planes from DOM media |
-| `gsap` | `gsap-core`, `gsap-frameworks`, `gsap-performance`, `gsap-plugins`, `gsap-react`, `gsap-scrolltrigger`, `gsap-timeline`, `gsap-utils` | Full official GreenSock (GSAP) skill suite |
-| `instagram-motion-reels` | `expensive-ui-motion`, `logo-reveal-motion`, `portfolio-intro-motion` | UI motion rules, logo reveals, and portfolio intro choreography |
-| `lenis` | `lenis` | Smooth scrolling synced with GSAP ScrollTrigger and WebGL |
-| `liquid-glass-js` | `liquid-glass-js` | WebGL Liquid Glass UI refraction, dispersion, and blur |
-| `liquid-logo` | `liquid-logo` | Real-time animated liquid-metal/chrome logo shaders |
-| `ogl` | `ogl` | Ultra-lightweight WebGL library and fullscreen GLSL shaders |
-| `postprocessing` | `postprocessing` | Three.js / R3F post-processing (Bloom, DOF, Chromatic Aberration) |
-| `r3f-scroll-rig` | `r3f-scroll-rig` | Sync 3D React Three Fiber meshes with HTML DOM on scroll |
-| `react-three-fiber` | `react-three-fiber` | Declarative 3D WebGL scenes in React/Next.js with Three.js & Drei |
-| `reanimate` | `reanimate` | Frame-by-frame reverse-engineering and verification of UI animations |
-| `shadergradient` | `shadergradient` | Animated 3D WebGL shader gradients for React/Next.js |
-| `threeui` | `threeui` | Interactive 3D/WebGL UI components from ThreeUI Community |
+- `animejs`, `barbajs`, `curtainsjs`, `gsap` (8 skills), `instagram-motion-reels` (3 skills), `lenis`, `liquid-glass-js`, `liquid-logo`, `ogl`, `postprocessing`, `r3f-scroll-rig`, `react-three-fiber`, `reanimate`, `shadergradient`, `threeui`
 
-### UI Libraries, Design Systems & Visual Craft
-| Plugin | Skills / Components | Description |
-| --- | --- | --- |
-| `hallmark` | `hallmark` | Editorial-quality web design skill to avoid generic AI layouts |
-| `impeccable` | `impeccable` | Design vocabulary for steering, auditing, and polishing interfaces |
-| `kokonutui` | `kokonutui-install-component` | 100+ open-source React components for AI chat & agents |
-| `motionsites-ai` | `motionsites-ai` | Structured prompt patterns for motion-rich SaaS & landing pages |
-| `nateherk-design` | `scroll-craft` | Scroll-driven interactive landing pages with full design floor |
-| `react-bits` | `react-bits` | Animated React/Next.js text, background, and UI components |
-| `shadcn-ui` | `shadcn`, `migrate-radix-to-base` | Official shadcn/ui component management & Radix-to-Base UI migration |
-| `skiper-ui` | `skiper-ui` | Uncommon animated shadcn/ui components with Tailwind & Motion |
-| `taste-skill` | `taste-skill` | Visual taste, art direction, and browser verification assets |
-| `ui-sdk` | `ui-sdk` | Headless UI behaviors (`@ui-sdk/core`) for focus, keyboard & ARIA |
-| `ui-ux-pro-max` | `ui-ux-pro-max`, `design`, `design-system`, `brand`, `ui-styling`, `banner-design`, `slides` | Design systems, token architecture, branding, banners & HTML slides |
-| `vengeance-ui` | `vengeance-ui` | Copy-paste animated React/Tailwind landing page components |
-| `watermelon-ui` | `watermelon-ui`, `make-interfaces-feel-better` | Free, source-backed React UI blocks, dashboards & polish |
+### UI Component Libraries, Design Systems & Visual Craft
+- `hallmark`, `impeccable`, `kokonutui`, `motionsites-ai`, `nateherk-design` (`scroll-craft`), `react-bits`, `shadcn-ui` (2 skills), `skiper-ui`, `taste-skill`, `ui-sdk`, `ui-ux-pro-max` (7 skills), `vengeance-ui`, `watermelon-ui` (2 skills)
 
-### Engineering, Security, Productivity & Customization
-| Plugin | Skills / Components | Description |
-| --- | --- | --- |
-| `cloudflare-security-audit` | `cloudflare-security-audit` | Multi-phase security audit workflow with verified findings |
-| `obsidian` | `obsidian-markdown`, `obsidian-bases`, `json-canvas`, `obsidian-cli`, `obsidian-headless`, `defuddle`, `knap` | Complete Obsidian vault toolkit (Markdown, Bases, Canvas, CLI, templates) |
-| `ponytail` | `ponytail`, `ponytail-audit`, `ponytail-debt`, `ponytail-gain`, `ponytail-help`, `ponytail-review` | Pragmatic YAGNI & simplicity-first coding and code review suite |
-| `superpowers` | 15 workflow skills (`brainstorming`, `writing-plans`, `executing-plans`, `systematic-debugging`, `test-driven-development`, `subagent-driven-development`, `verification-before-completion`, etc.) | End-to-end disciplined software engineering workflow |
-| `atelier-observatory` | UI Theme | Warm golden-hour umber, amber gold, and misty cyan dark theme |
-| `atom` | Lifecycle Hooks | Pixel mascot for the Antigravity CLI status line |
+### Engineering, Security, Knowledge & Themes
+- `cloudflare-security-audit`, `obsidian` (7 skills), `ponytail` (6 skills), `superpowers` (15 workflow skills), `atelier-observatory` (Golden Horizon dark UI theme), `atom` (CLI status-line mascot hooks)
 
 ---
 
-## Standalone Global Skills (`skills/` — 2 included)
+## Antigravity Official & Partner Marketplace Plugins (`marketplace-plugins/` — 28 plugins, 294 skills)
 
-| Skill | Upstream Source | Description |
-| --- | --- | --- |
-| `anatomy` | `wheresryan22/anatomy` | Structural inspection & reference anatomy skill |
-| `find-skills` | `vercel-labs/skills` | Discover and install new agent skills |
-
----
-
-## Official & Partner Marketplace Plugins (`config/marketplace-plugins.json` — 28 cataloged)
-
-Install these directly from the Antigravity Plugins Manager instead of vendoring official bundles:
+Full source included here AND cataloged in `config/marketplace-plugins.json`:
 
 - **Google Workspace:** `gmail`, `gcalendar`, `gdocs`, `gdrive`, `gsheets`, `gslides`
-- **Google Platforms & Web:** `android-cli-plugin`, `firebase`, `gemini-api`, `modern-web-guidance-plugin`
-- **Design, Media & Publishing:** `canva`, `figma`, `mobbin`, `netlify`, `spacefast`
+- **Google Platforms & Web:** `android-cli-plugin` (3), `firebase` (13), `gemini-api` (6), `modern-web-guidance-plugin` (2)
+- **Design, Media & Publishing:** `canva` (15), `figma` (38), `mobbin` (4), `netlify` (48), `spacefast` (53)
 - **Meetings & Security:** `granola`, `wispr-flow`, `virustotal`
-- **Science:** `science-overview`, `chemistry`, `genomics`, `scientific-literature`, `structural-biology`
-- **Robotics:** `robotics-overview`, `robotics-hardware-design`, `robotics-planning-and-control`, `robotics-simulation`, `human-robot-interaction`
+- **Science:** `science-overview`, `chemistry` (14), `genomics` (18), `scientific-literature` (19), `structural-biology` (18)
+- **Robotics:** `robotics-overview` (2), `robotics-hardware-design` (2), `robotics-planning-and-control` (13), `robotics-simulation` (17), `human-robot-interaction`
+
+---
+
+## Other Agent Ecosystems Included
+
+- **Antigravity Built-in (`builtin/` — 21 skills + `swarm`):** `agy-customizations`, `antigravity_guide`, `automation`, `conversations`, `document_deliverables`, `generative_ui`, `mcp-app-development`, `memory`, `migrate-agent-settings`, `migrate-workflows`, `native_swarm*`, `permissioned-github`, `plugin`, `run-workflow`, `swarm_*`, `theme`, `ui-plugin-navigation`.
+- **Standalone Global Skills (`skills/` — 2 skills):** `anatomy` (`wheresryan22/anatomy`), `find-skills` (`vercel-labs/skills`).
+- **Android Studio (`android-studio/skills/` — 44 skills):** `adaptive`, `android-cli`, `android-for-cars-parked-apps`, `android-intent-security`, `android-jni-security`, `android-permissions-security`, `android-profiler`, `anr-audit-and-fix`, `appfunctions`, `camerax`, `display-glasses-with-jetpack-compose-glimmer`, `edge-to-edge`, `engage-sdk-integration`, `firebase-*` (10 skills), `glance-*`, `ios-to-android`, `jetpack-compose-performance`, `leanback-to-compose-tv-migration`, `media3-cast-integration`, `ml-kit-genai-*` (4 skills), `navigation-3`, `navigation-event`, `play-billing-library-version-upgrade`, `play-policy-insights`, `projected-hardware`, `r8-analyzer`, `restore-credentials`, `testing-setup`, `verified-email`, `wear-compose-m3`, `wear-widgets`.
+- **Cursor (`cursor/skills/` — 13 skills):** `babysit`, `canvas`, `create-hook`, `create-rule`, `create-skill`, `create-subagent`, `migrate-to-skills`, `sdk`, `shell`, `split-to-prs`, `statusline`, `update-cli-config`, `update-cursor-settings`.
+- **OpenInterpreter / Codex (`openinterpreter/` — 7 system skills + 62 plugins / 542 total skills):** System skills (`imagegen`, `openai-docs`, `plugin-creator`, `qa-testing`, `review-agent`, `skill-creator`, `skill-installer`) plus 62 full plugins (`adobe`, `airtable`, `atlassian-rovo`, `boltz-api-cli`, `build-ios-apps`, `build-macos-apps`, `build-web-apps`, `build-web-data-visualization`, `canva`, `chatcut`, `circleci`, `clickup`, `cloudflare`, `coderabbit`, `codex-security`, `consensus`, `creative-production`, `data-analytics`, `datadog`, `dropbox`, `expo`, `figma`, `game-studio`, `github`, `gmail`, `google-calendar`, `google-drive`, `granola`, `higgsfield`, `hyperframes`, `life-science-research`, `linear`, `lovable`, `magicpath`, `mixpanel-headless`, `monday-com`, `ngs-analysis`, `notion`, `nvidia`, `openai-ads-conversions`, `openai-developers`, `outlook-calendar`, `outlook-email`, `plugin-eval`, `posthog`, `product-design`, `public-equity-investing`, `remotion`, `sentry`, `sharepoint`, `shopify`, `slack`, `stripe`, `supabase`, `superpowers`, `teams`, `temporal`, `test-android-apps`, `twilio-developer-kit`, `vercel`, `zoom`, `zotero`).
 
 ---
 
 ## Custom Automations (`automations/`)
 
-1. **`summarize-and-document`** — Weekly scheduled sidecar that reviews unlinked conversations, builds project/conversation hubs, and saves structured documentation into an Obsidian vault.
-2. **`weekly-vault-sync`** — Weekly dual-vault sync & conceptual linker (`vault_universal_linker.py`) that:
-   - Extracts text locally from PDFs (`pymupdf`), Office docs (`.pptx`/`.docx`/`.xlsx`), JSON/Canvas files, and images (local Ollama `moondream` vision model with 30-day caching).
-   - Builds TF-IDF similarity links across notes and media and exports a compact 1-line-per-file `vault_digest.txt` for low-token LLM cross-linking.
-   - Configure via environment variables: `VAULT_PATH`, `OLLAMA_URL`, and `VISION_MODEL`.
+1. **`summarize-and-document`** — Scheduled sidecar template that reviews unlinked conversations, builds project/conversation hubs, and saves structured documentation into an Obsidian vault.
+2. **`weekly-vault-sync`** — Dual-vault sync & conceptual linker (`vault_universal_linker.py`) that locally extracts PDFs (`pymupdf`), Office docs, JSON/Canvas files, and images (Ollama `moondream` vision model with 30-day cache), builds TF-IDF links, and exports a compact `vault_digest.txt` for low-token LLM cross-linking. Configure via `VAULT_PATH`, `OLLAMA_URL`, and `VISION_MODEL`.
 
 ---
 
-## Quick Restore
-
-### Windows (PowerShell)
+## Quick Restore (Windows PowerShell)
 
 ```powershell
 git clone https://github.com/Dreamthe2nd/antigravity-setup.git
 cd antigravity-setup
+
+# Restore Antigravity community plugins + standalone skills + MCP template
 .\scripts\install.ps1
+
+# Or restore everything (including Marketplace plugins, Android Studio, Cursor, and OpenInterpreter skills)
+.\scripts\install.ps1 -All
 ```
 
-Then:
-1. Edit `~/.gemini/config/mcp_config.json` and replace `YOUR_STITCH_API_KEY` with your real API key.
-2. Open the Antigravity **Plugins Manager** and install any desired official/partner plugins listed in `config/marketplace-plugins.json`.
-3. Optionally copy `automations/*/sidecar.example.json` to `~/.gemini/config/sidecars/<name>/sidecar.json` and replace `<PRIMARY_VAULT_PATH>`, `<LINKED_VAULT_PATH>`, and `<SIDECAR_DIR>` with your local paths.
+Then edit `~/.gemini/config/mcp_config.json` to add your Stitch API key (and sign in to any remote Marketplace MCP servers via the Plugins Manager).
